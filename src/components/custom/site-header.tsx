@@ -111,7 +111,7 @@ export function SiteHeader() {
               <p className="mt-6 border-t border-border pt-4 font-mono text-[11px] leading-relaxed text-muted-foreground">
                 Surviba Towers, S.R. Nagar, Hyderabad – 500038
                 <br />
-                Two campuses · Mon–Sat, 9 AM – 7 PM
+                Mon–Sat, 9 AM – 7 PM
               </p>
             </SheetContent>
           </Sheet>

@@ -214,7 +214,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'optional',
       'csat',
     ],
-    answer: `UPSC CSE — the examination for the IAS, IPS and IFS — is our flagship programme, taught as one integrated arc: Prelims and Mains on a single strategy, then interview guidance with DAF-based mock panels. Rohith Sir leads the teaching with more than ten years of classroom experience, backed by a full test series with evaluated answer writing. Prepare offline at our ${BRAND.city} campuses or online through the ${BRAND.app.name}.`,
+    answer: `UPSC CSE — the examination for the IAS, IPS and IFS — is our flagship programme, taught as one integrated arc: Prelims and Mains on a single strategy, then interview guidance with DAF-based mock panels. Rohith Sir leads the teaching with more than ten years of classroom experience, backed by a full test series with evaluated answer writing. Prepare offline at our S.R. Nagar campus or online through the ${BRAND.app.name}.`,
   },
   {
     id: 'tgpsc',
