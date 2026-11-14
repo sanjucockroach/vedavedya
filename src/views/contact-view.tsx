@@ -50,7 +50,7 @@ export function ContactView() {
 
       {/* Campus cards with maps */}
       <section aria-label="Campuses" className="mt-10">
-        <Reveal group gap={150} className="grid gap-6 lg:grid-cols-2">
+        <Reveal group gap={150} className="grid gap-6">
           {BRAND.campuses.map((campus) => (
           <article
             key={campus.id}
@@ -124,7 +124,7 @@ export function ContactView() {
                 </SelectTrigger>
                 <SelectContent>
                   <SelectItem value="upsc-cse">UPSC CSE (IAS / IPS / IFS)</SelectItem>
-                  <SelectItem value="tspsc">TSPSC Group 1</SelectItem>
+                  <SelectItem value="tgpsc">TGPSC Group 1</SelectItem>
                   <SelectItem value="appsc">APPSC Group 1 & 2</SelectItem>
                   <SelectItem value="state-psc">Other State PSC</SelectItem>
                   <SelectItem value="test-series">Test Series & Answer Writing</SelectItem>
@@ -152,7 +152,7 @@ export function ContactView() {
           <p className="text-[12.5px] leading-relaxed text-muted-foreground">
             This preview stores your note on this device only, no data leaves your browser.
             For admissions and fee schedules, call or WhatsApp {BRAND.phone}, or visit
-            either campus between 9 AM and 7 PM.
+            the S.R. Nagar campus between 9 AM and 7 PM.
           </p>
         </form>
         </Reveal>
@@ -240,7 +240,7 @@ export function ContactView() {
             <p className="mt-3 text-sm leading-relaxed text-primary-foreground/85">
               Fee structures are programme-specific and shared transparently on
               enquiry. Bring your academic details and preferred timing to
-              either campus; a batch plan is mapped for you the same day.
+              the campus; a batch plan is mapped for you the same day.
             </p>
           </div>
         </Reveal>

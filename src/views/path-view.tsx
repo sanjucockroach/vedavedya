@@ -22,7 +22,7 @@ export function PathView() {
         </h1>
         <p className="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-muted-foreground">
           Every programme is taught by Rohith Sir and the expert faculty team
-          across the S.R. Nagar and Knowledge Park campuses, with a full test
+          at the S.R. Nagar campus, with a full test
           series, app-based digital material and small capped batches built
           into the rhythm. Start with the one-week free demo — online or offline.
         </p>
@@ -92,7 +92,7 @@ export function PathView() {
           <div>
             <p className="font-medium text-foreground">Listed fees, no surprises</p>
             <p className="mt-1.5">
-              As listed: UPSC CSE (Prelims + Mains) ₹60,000 and TSPSC Group 1
+              As listed: UPSC CSE (Prelims + Mains) ₹60,000 and TGPSC Group 1
               ₹25,000 for the regular 6-month programmes — the desk confirms
               the current schedule for every other track.
             </p>
@@ -101,7 +101,7 @@ export function PathView() {
             <p className="font-medium text-foreground">Batch plans mapped same day</p>
             <p className="mt-1.5">
               Share your goal, stage and preferred timing at the desk; a batch
-              plan at S.R. Nagar or Knowledge Park is mapped for you the same
+              plan at the S.R. Nagar campus is mapped for you the same
               day. Call{` ${BRAND.phone}`} (9 AM – 7 PM, Mon–Sat).
             </p>
           </div>
@@ -119,16 +119,16 @@ export function PathView() {
         <div className="flex items-center gap-2.5">
           <Landmark className="h-5 w-5 text-gold" aria-hidden />
           <h2 className="font-serif text-xl font-semibold">
-            Every examination, two campuses
+            Every examination, one campus
           </h2>
         </div>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-primary-foreground/85">
           Dedicated batches cover UPSC CSE and the state services of Telangana
           and Andhra Pradesh — plus other State PSC examinations — offline at
-          S.R. Nagar or Knowledge Park, or online.
+          S.R. Nagar, or online.
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
-          {['UPSC CSE', 'TSPSC Group 1', 'APPSC Group 1 & 2', 'State PSC', 'Prelims', 'Mains', 'CSAT', 'Interview', 'Test Series', 'Mock Interview'].map((e) => (
+          {['UPSC CSE', 'TGPSC Group 1', 'APPSC Group 1 & 2', 'State PSC', 'Prelims', 'Mains', 'CSAT', 'Interview', 'Test Series', 'Mock Interview'].map((e) => (
             <li
               key={e}
               className="rounded-full border border-primary-foreground/25 bg-primary-foreground/10 px-3.5 py-1.5 font-mono text-[12px] tracking-wide"

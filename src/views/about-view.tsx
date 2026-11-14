@@ -28,12 +28,12 @@ export function AboutView() {
               identity written into its name: {BRAND.crestMotto.toLowerCase()} — IAS, IPS
               and IFS. Led by Rohith Sir, whose UPSC classroom experience spans more
               than a decade, the academy runs comprehensive programmes for UPSC CSE,
-              TSPSC Group 1, APPSC and other State PSC examinations — so that
+              TGPSC Group 1, APPSC and other State PSC examinations — so that
               preparation is a timetable, not a slogan.
             </p>
             <p>
-              The academy is built for real schedules. Offline classrooms run at the
-              S.R. Nagar and Knowledge Park campuses, live classes and 1,500+ recorded
+              The academy is built for real schedules. Offline classrooms run at
+              the S.R. Nagar campus, live classes and 1,500+ recorded
               sessions travel on the Hyderabad IAS Academy app, and the campus at
               Surviba Towers sits about 60 metres from S.R. Nagar metro. A full test
               series, DAF-based mock interviews and hostel assistance for residential
@@ -76,7 +76,7 @@ export function AboutView() {
                 className="h-56 w-full object-cover"
               />
               <figcaption className="border-t border-border p-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                Study spaces at Surviba Towers & Knowledge Park
+                Study spaces at Surviba Towers, S.R. Nagar
               </figcaption>
             </figure>
           </Reveal>
@@ -98,7 +98,7 @@ export function AboutView() {
             <dl className="mt-4 space-y-3 text-sm">
               {[
                 ['Established', BRAND.establishedNote],
-                ['Campuses', 'S.R. Nagar (Surviba Towers) & Knowledge Park'],
+                ['Campus', 'S.R. Nagar (Surviba Towers), Hyderabad'],
                 ['Learning', 'Hybrid — offline + Hyderabad IAS Academy app'],
                 ['Testing', 'Full test series · evaluated answer writing'],
                 ['Interviews', 'DAF-based mock panels with feedback'],

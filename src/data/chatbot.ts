@@ -14,12 +14,11 @@ export const CHAT_STARTERS: string[] = [
   'Fee structure',
   'Free demo week',
   'Campus locations',
-  'TSPSC Group 1',
+  'TGPSC Group 1',
   'Talk to admissions',
 ];
 
 const PRIMARY_CAMPUS = BRAND.campuses[0];
-const SECOND_CAMPUS = BRAND.campuses[1];
 
 /**
  * Joins a campus's address lines from BRAND, dropping any third-party
@@ -69,7 +68,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'exams covered',
       'classes offered',
     ],
-    answer: `${BRAND.name} prepares you for the full civil-services arc: UPSC CSE (Prelims + Mains carried into interview guidance), TSPSC Group 1, APPSC Group 1 & 2, and other State PSC examinations — plus a complete test series, evaluated answer writing and DAF-based mock interviews. Start with the one-week free demo, online or offline. Ask about any programme by name and I will brief you on it.`,
+    answer: `${BRAND.name} prepares you for the full civil-services arc: UPSC CSE (Prelims + Mains carried into interview guidance), TGPSC Group 1, APPSC Group 1 & 2, and other State PSC examinations — plus a complete test series, evaluated answer writing and DAF-based mock interviews. Start with the one-week free demo, online or offline. Ask about any programme by name and I will brief you on it.`,
   },
   {
     id: 'fees',
@@ -89,7 +88,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'discount',
       'scholarship',
     ],
-    answer: `As listed for the regular 6-month programmes: UPSC CSE (Prelims + Mains) is ₹60,000 and TSPSC Group 1 is ₹25,000 — the academy is known for keeping quality coaching among the most affordable in Hyderabad. APPSC, test series and interview guidance are quoted at the desk. Call ${BRAND.phone} (${BRAND.hours}) or ask on WhatsApp for the current schedule of your programme.`,
+    answer: `As listed for the regular 6-month programmes: UPSC CSE (Prelims + Mains) is ₹60,000 and TGPSC Group 1 is ₹25,000 — the academy is known for keeping quality coaching among the most affordable in Hyderabad. APPSC, test series and interview guidance are quoted at the desk. Call ${BRAND.phone} (${BRAND.hours}) or ask on WhatsApp for the current schedule of your programme.`,
     action: 'whatsapp',
   },
   {
@@ -131,7 +130,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'knowledge park',
       'metro',
     ],
-    answer: `We teach at two campuses in ${BRAND.city}. The ${PRIMARY_CAMPUS.name} (${PRIMARY_CAMPUS.role}) is at ${campusAddress(PRIMARY_CAMPUS)} — about 60 metres from S.R. Nagar metro station — with helpline ${PRIMARY_CAMPUS.phone}. The ${SECOND_CAMPUS.name} runs from ${campusAddress(SECOND_CAMPUS)}, helpline ${SECOND_CAMPUS.phone}. Ask me for directions and the desk will guide you.`,
+    answer: `We teach at the ${PRIMARY_CAMPUS.name} in ${BRAND.city} (${PRIMARY_CAMPUS.role}): ${campusAddress(PRIMARY_CAMPUS)} — about 60 metres from S.R. Nagar metro station — with helpline ${PRIMARY_CAMPUS.phone}. Ask me for directions and the desk will guide you.`,
   },
   {
     id: 'timings',
@@ -169,7 +168,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'email',
       'helpline',
     ],
-    answer: `Our primary admissions line is ${BRAND.phone} — it doubles as our WhatsApp number, answered ${BRAND.hours}. You can also reach the Knowledge Park helpline at ${SECOND_CAMPUS.phone} or write to ${BRAND.email}. Walk-ins are welcome at either campus — ask me for the campus locations if you need directions.`,
+    answer: `Our primary admissions line is ${BRAND.phone} — it doubles as our WhatsApp number, answered ${BRAND.hours}. You can also write to ${BRAND.email}. Walk-ins are welcome at the S.R. Nagar campus — ask me for the location if you need directions.`,
   },
   {
     id: 'admission',
@@ -218,8 +217,9 @@ const CHAT_INTENTS: Array<ChatIntent> = [
     answer: `UPSC CSE — the examination for the IAS, IPS and IFS — is our flagship programme, taught as one integrated arc: Prelims and Mains on a single strategy, then interview guidance with DAF-based mock panels. Rohith Sir leads the teaching with more than ten years of classroom experience, backed by a full test series with evaluated answer writing. Prepare offline at our ${BRAND.city} campuses or online through the ${BRAND.app.name}.`,
   },
   {
-    id: 'tspsc',
+    id: 'tgpsc',
     patterns: [
+      'tgpsc',
       'tspsc',
       'telangana',
       'group 1',
@@ -229,7 +229,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'state pcs',
       'tsp',
     ],
-    answer: `TSPSC Group 1 runs as a dedicated Telangana state-services batch — the syllabus mapped paper by paper, with state-specific current affairs and Telugu-medium explanations alongside English. As listed, the regular 6-month programme is ₹25,000, taught with the same test-series and evaluation discipline as the UPSC track. Offline batches run at the ${PRIMARY_CAMPUS.name}, with online support on the ${BRAND.app.name}.`,
+    answer: `TGPSC Group 1 — conducted by the Telangana Public Service Commission — runs as a dedicated state-services batch: the syllabus mapped paper by paper, with state-specific current affairs and Telugu-medium explanations alongside English. As listed, the regular 6-month programme is ₹25,000, taught with the same test-series and evaluation discipline as the UPSC track. Offline batches run at the ${PRIMARY_CAMPUS.name}, with online support on the ${BRAND.app.name}.`,
   },
   {
     id: 'appsc-state',
@@ -323,7 +323,7 @@ const CHAT_INTENTS: Array<ChatIntent> = [
       'accommodation',
       'outstation',
     ],
-    answer: `The ${PRIMARY_CAMPUS.name} sits in Surviba Towers, about 60 metres from S.R. Nagar metro station, and hostel assistance is arranged near campus for residential aspirants — outstation students settle in during the first week and build the day around study, tests and mentoring. ${SECOND_CAMPUS.name} extends the same teaching to Knowledge Park.`,
+    answer: `The ${PRIMARY_CAMPUS.name} sits in Surviba Towers, about 60 metres from S.R. Nagar metro station, and hostel assistance is arranged near campus for residential aspirants — outstation students settle in during the first week and build the day around study, tests and mentoring.`,
   },
   {
     id: 'rating',

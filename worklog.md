@@ -231,3 +231,18 @@ Work Log:
 - Purge: grep sweep across src/ scripts/ README/worklog — zero remaining History IAS/Nagarjuna/Varanasi/Durgakund/Lanka/Rudra/Dheman/GS SCORE brand strings (Sri Lanka & Ganga-via-Varanasi geo content retained as legitimate syllabus material).
 - Verification: lint clean; agent-browser full-page screenshots + VLM audit on all views; console/errors clean; chatbot, reveals, accordion, cart verified.
 - Git: remote switched to https://github.com/sanjucockroach/hyderabadiasacademy.git; committed and pushed to main.
+
+---
+Task ID: HIAS-2
+Agent: orchestrator (main)
+Task: Fix user-reported issues — old favicon, absent content, dated fonts, TGPSC naming, SR Nagar single campus, non-functional pages
+
+Work Log:
+- Favicon: full icon set regenerated with a fresh render (crest at 86% on white, new byte signatures — /favicon.ico now 4237 bytes, md5 6e8ff8e81c) for favicon.ico (16/32/48), favicon-16/32/48, icon-192/512, apple-touch-icon, and src/app/favicon.ico; layout metadata cache-bust bumped ?v=2 → ?v=3. Root cause of "old logo" was browser cache serving stale bytes — new bytes + v3 force refetch.
+- Content-absence root-caused to two reveal-robustness holes and fixed permanently:
+  1. If hydration never completes (stale cached chunk, JS error), every Reveal wrapper stayed at inline opacity:0 forever. Fix: Reveal arms `reveal-armed` on <html>; an unlayered CSS failsafe `html:not(.reveal-armed) .reveal-root { opacity:1 !important; transform:none !important }` forces all content visible whenever JS is absent/broken (verified programmatically: hidden 0 → rescued 1 on un-arm). Note: rule had to live OUTSIDE Tailwind v4 `@layer utilities` (dropped there); unlayered also outranks layers + inline.
+  2. Instant scroll jumps (End key/anchor/find-in-page) could carry elements past the viewport without ever intersecting the IO fold line, leaving sections hidden. Fix: rAF-throttled scroll/resize fallback reveals any wrapper whose top rises above the fold; verified jump-to-bottom leaves 0 hidden on every view.
+- Typography upgraded to officer-grade government pairing: Libre Franklin (500–800) display + Public Sans (400–600) body via next/font (IBM Plex Mono kept for data); --font-serif/h1–h4 fallback chains switched to sans; letter-spacing -0.015em. Computed styles confirm Libre Franklin/Public Sans active.
+- TSPSC → TGPSC across site.ts, types.ts (course id tspsc-group-1 → tgpsc-group-1), chatbot.ts (intent tgpsc + legacy 'tspsc' pattern retained for matching, answer cites Telangana Public Service Commission), home/about/path/contact views, footer, layout metadata, README. Verified vs official source (tgpsc.gov.in): commission renamed Telangana Public Service Commission.
+- Single campus: Knowledge Park campus removed from BRAND.campuses; chatbot SECOND_CAMPUS usages rewritten (crash risk removed); footer campuses[1] phone row removed; contact grid now single full-width card with live Google Map pin; copy updated in home hero/method/CTA, about (story/caption/at-a-glance), path (intro/fee policy/exam strip "one campus"), cart-drawer toast, contact form/fee-counselling; OG description updated. Grep sweep: zero TSPSC/Knowledge Park/99887/500081 traces in src + README.
+- Verification: lint clean; all 7 routes reveal fully (hidden=0 after jump-to-bottom); console/errors clean; chatbot E2E (campus answer = SR Nagar only; TGPSC starter + fee intent correct); FAQ accordion opens; mobile 390px (no horizontal overflow, 0 hidden); favicon HTTP 200 fresh bytes; VLM audit home/path/about: all content rendered, TGPSC correct, no Knowledge Park.

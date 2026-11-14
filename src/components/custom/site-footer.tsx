@@ -36,10 +36,10 @@ export function SiteFooter() {
           </p>
           <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted-foreground">
             {BRAND.tagline}. Established in {BRAND.establishedNote} at S.R. Nagar,
-            Hyderabad, the academy prepares aspirants for UPSC CSE, TSPSC, APPSC
+            Hyderabad, the academy prepares aspirants for UPSC CSE, TGPSC, APPSC
             and other State PSC examinations — with a full test series, mock
-            interview panels and the Hyderabad IAS Academy app — across its
-            S.R. Nagar and Knowledge Park campuses.
+            interview panels and the Hyderabad IAS Academy app — at its
+            S.R. Nagar campus.
           </p>
           <a
             href={BRAND.app.storeUrl}
@@ -80,9 +80,6 @@ export function SiteFooter() {
               <span>
                 <span className="font-medium text-foreground/85">S.R. Nagar Campus:</span>{' '}
                 {BRAND.addressLine1} {BRAND.addressLine2} {BRAND.addressLine3}
-                <br />
-                <span className="font-medium text-foreground/85">Knowledge Park Campus:</span> Knowledge
-                Park, Hyderabad, Telangana – 500081
               </span>
             </li>
             <li className="flex items-center gap-2">
@@ -99,12 +96,6 @@ export function SiteFooter() {
                   className="rounded-sm hover:text-foreground hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
                 >
                   {BRAND.phoneAlt}
-                </a>
-                <a
-                  href={`tel:${BRAND.campuses[1].phone.replace(/\s/g, '')}`}
-                  className="rounded-sm hover:text-foreground hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
-                >
-                  {BRAND.campuses[1].phone} (Knowledge Park)
                 </a>
               </span>
             </li>

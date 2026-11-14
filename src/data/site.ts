@@ -15,9 +15,9 @@ export const BRAND = {
   established: 2022,
   establishedNote: '2022',
   crestMotto: 'Institute for Civil Aspirants',
-  tagline: 'Your Pathway to Civil Services Success — UPSC · TSPSC · APPSC',
+  tagline: 'Your Pathway to Civil Services Success — UPSC · TGPSC · APPSC',
   mission:
-    'Preparing UPSC CSE, TSPSC and APPSC aspirants from S.R. Nagar, Hyderabad since 2022 — expert faculty, comprehensive courses and proven success strategies.',
+    'Preparing UPSC CSE, TGPSC and APPSC aspirants from S.R. Nagar, Hyderabad since 2022 — expert faculty, comprehensive courses and proven success strategies.',
   city: 'Hyderabad',
   state: 'Telangana',
   /** Primary admission helpline: call & WhatsApp. */
@@ -33,7 +33,7 @@ export const BRAND = {
   addressLine2: 'Bapu Nagar, Sanjeeva Reddy Nagar (S.R. Nagar),',
   addressLine3: 'Hyderabad, Telangana 500038',
   landmark:
-    'Surviba Towers at the Umesh Chandra Statue junction, about 60 metres from S.R. Nagar metro station — with a second campus at Knowledge Park, Hyderabad.',
+    'Surviba Towers at the Umesh Chandra Statue junction, Bapu Nagar, S.R. Nagar — about 60 metres from S.R. Nagar metro station, Hyderabad.',
   social: {
     instagram: 'https://www.instagram.com/hyderabadias',
     instagramLabel: 'Hyderabad IAS Academy on Instagram',
@@ -45,29 +45,18 @@ export const BRAND = {
     storeUrl: 'https://play.google.com/store/search?q=Hyderabad%20IAS%20Academy&c=apps',
     blurb: 'Live and recorded classes, tests and notes for online and hybrid students.',
   },
-  /** Campuses as supplied by the academy. */
+  /** Campus as supplied by the academy (single campus for now). */
   campuses: [
     {
       id: 'sr-nagar',
       name: 'S.R. Nagar Campus',
-      role: 'Primary campus & admissions',
+      role: 'Campus & admissions',
       addressLine1: '1st Floor, Surviba Towers, 247/3RT, Near Umesh Chandra Statue,',
       addressLine2: 'Bapu Nagar, Sanjeeva Reddy Nagar (S.R. Nagar),',
       addressLine3: 'Hyderabad, Telangana 500038',
       phone: '+91 79813 09298',
-      phoneNote: 'Call & WhatsApp (primary admissions)',
+      phoneNote: 'Call & WhatsApp (admissions)',
       mapQuery: 'Hyderabad IAS Academy, Surviba Towers, SR Nagar, Hyderabad, Telangana 500038',
-    },
-    {
-      id: 'knowledge-park',
-      name: 'Knowledge Park Campus',
-      role: 'Knowledge Park · Hyderabad',
-      addressLine1: 'Knowledge Park,',
-      addressLine2: 'Hyderabad, Telangana 500081',
-      addressLine3: '',
-      phone: '+91 99887 76655',
-      phoneNote: 'Knowledge Park helpline',
-      mapQuery: 'Knowledge Park, Hyderabad, Telangana 500081',
     },
   ] as Array<{
     id: string;
@@ -94,7 +83,7 @@ export const LEARN_PILLARS: Array<{ title: string; line: string; icon: LucideIco
   {
     title: 'State services, Telugu-friendly',
     line:
-      'Dedicated TSPSC Group 1 and APPSC batches run alongside civil services, taught in English and Telugu so the language never decides who keeps up.',
+      'Dedicated TGPSC Group 1 and APPSC batches run alongside civil services, taught in English and Telugu so the language never decides who keeps up.',
     icon: Landmark,
   },
   {
@@ -117,7 +106,7 @@ export const WHY_CHOOSE: string[] = [
   'Teaching led by Rohith Sir, whose UPSC classroom experience spans more than a decade',
   'One week of free demo classes — attend online or offline without paying a rupee',
   'Integrated Prelims + Mains strategy, so the two stages are one syllabus, not two',
-  'Dedicated TSPSC and APPSC state-services batches alongside UPSC CSE',
+  'Dedicated TGPSC and APPSC state-services batches alongside UPSC CSE',
   'Bilingual classroom — instruction and material in English and Telugu',
   'Small interactive batches capped near 35–40 students so doubts actually get answered',
   'Complete test series with evaluated answer writing and mock interview panels',
@@ -130,7 +119,7 @@ export const WHY_CHOOSE: string[] = [
 
 export const AUDIENCES: string[] = [
   'UPSC CSE aspirants — IAS | IPS | IFS',
-  'TSPSC Group 1 aspirants',
+  'TGPSC Group 1 aspirants',
   'APPSC Group 1 & 2 aspirants',
   'Other State PSC candidates',
   'Working aspirants on hybrid slots',
@@ -158,10 +147,10 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     name: 'S. Sharma',
-    service: 'TSPSC Group 1 · Regular batch',
+    service: 'TGPSC Group 1 · Regular batch',
     initials: 'SS',
     quote:
-      'The TSPSC batch is state-specific, not a recycled UPSC notes file. Telugu-medium explanations made Paper-II far less intimidating than self-study ever was.',
+      'The TGPSC batch is state-specific, not a recycled UPSC notes file. Telugu-medium explanations made Paper-II far less intimidating than self-study ever was.',
   },
   {
     name: 'K. Vaishnavi',
@@ -198,11 +187,11 @@ export const TESTIMONIALS: Testimonial[] = [
 export const FAQS: Array<{ q: string; a: string }> = [
   {
     q: 'Which courses does Hyderabad IAS Academy offer?',
-    a: 'UPSC CSE (Prelims + Mains, carried into interview guidance), TSPSC Group 1, APPSC Group 1 & 2, and batches for other State PSC examinations — with a full test series, evaluated answer writing and mock interview panels.',
+    a: 'UPSC CSE (Prelims + Mains, carried into interview guidance), TGPSC Group 1, APPSC Group 1 & 2, and batches for other State PSC examinations — with a full test series, evaluated answer writing and mock interview panels.',
   },
   {
-    q: 'Where are the campuses located?',
-    a: 'Two campuses in Hyderabad: the S.R. Nagar Campus on the 1st Floor of Surviba Towers, 247/3RT, near Umesh Chandra Statue, Bapu Nagar, Sanjeeva Reddy Nagar (Telangana 500038) — about 60 metres from S.R. Nagar metro — and the Knowledge Park Campus in Hyderabad (Telangana 500081).',
+    q: 'Where is the campus located?',
+    a: 'The S.R. Nagar Campus runs from the 1st Floor of Surviba Towers, 247/3RT, near Umesh Chandra Statue, Bapu Nagar, Sanjeeva Reddy Nagar (S.R. Nagar), Hyderabad, Telangana 500038 — about 60 metres from S.R. Nagar metro station.',
   },
   {
     q: 'What are the academy timings?',
@@ -214,7 +203,7 @@ export const FAQS: Array<{ q: string; a: string }> = [
   },
   {
     q: 'What are the fees?',
-    a: 'As listed for the regular 6-month programmes: UPSC CSE (Prelims + Mains) at ₹60,000 and TSPSC Group 1 at ₹25,000. The academy positions itself among the most affordable quality options in Hyderabad — the admissions desk confirms the current schedule for every programme.',
+    a: 'As listed for the regular 6-month programmes: UPSC CSE (Prelims + Mains) at ₹60,000 and TGPSC Group 1 at ₹25,000. The academy positions itself among the most affordable quality options in Hyderabad — the admissions desk confirms the current schedule for every programme.',
   },
   {
     q: 'Is there an app for online learning?',
@@ -234,7 +223,7 @@ export const FAQS: Array<{ q: string; a: string }> = [
   },
   {
     q: 'How do I enrol?',
-    a: 'Call or WhatsApp +91 79813 09298, or walk into the S.R. Nagar Campus between 9 AM and 7 PM, Monday to Saturday. Start with the free demo week; the admissions desk maps your batch plan the same day.',
+    a: 'Call or WhatsApp +91 79813 09298, or walk into the S.R. Nagar Campus (Surviba Towers) between 9 AM and 7 PM, Monday to Saturday. Start with the free demo week; the admissions desk maps your batch plan the same day.',
   },
 ];
 

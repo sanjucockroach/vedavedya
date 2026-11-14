@@ -106,7 +106,7 @@ export function CartDrawer() {
                 onClick={() =>
                   toast('Enrolment opens on confirmation', {
                     description:
-                      `Call or WhatsApp ${BRAND.phone} (9 AM–7 PM, Mon–Sat) or visit the S.R. Nagar or Knowledge Park campus to confirm your seat.`,
+                      `Call or WhatsApp ${BRAND.phone} (9 AM–7 PM, Mon–Sat) or visit the S.R. Nagar campus to confirm your seat.`,
                   })
                 }
               >

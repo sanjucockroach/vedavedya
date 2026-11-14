@@ -134,16 +134,16 @@ export const COURSE_CATALOG: CourseItem[] = [
     badge: 'Flagship',
   },
   {
-    id: 'tspsc-group-1',
-    name: 'TSPSC Group 1 Programme',
+    id: 'tgpsc-group-1',
+    name: 'TGPSC Group 1 Programme',
     kind: 'course',
     mode: 'Offline & Online',
     blurb:
-      'A dedicated Telangana state-services batch — TSPSC Group 1 syllabus mapped paper by paper, with state-specific current affairs and bilingual teaching.',
+      'A dedicated Telangana state-services batch — TGPSC Group 1 syllabus mapped paper by paper, with state-specific current affairs and bilingual teaching.',
     price: '₹25,000',
     period: '6-month regular batch (as listed)',
     highlights: [
-      'Paper-wise TSPSC Group 1 syllabus coverage',
+      'Paper-wise TGPSC Group 1 syllabus coverage',
       'Telugu-medium explanations alongside English',
       'State-specific current affairs and answer writing',
       'Regular test series with evaluation feedback',

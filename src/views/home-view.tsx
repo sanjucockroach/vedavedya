@@ -26,7 +26,7 @@ export function HomeView() {
       <section className="mx-auto max-w-6xl px-4 pb-16 pt-14 text-center sm:px-6 sm:pt-20 lg:pt-24">
         <Reveal delay={60} y={14}>
           <p className="font-mono text-[12px] uppercase tracking-[0.16em] text-gold-ink">
-            UPSC CSE · TSPSC · APPSC · State PSC · Hyderabad
+            UPSC CSE · TGPSC · APPSC · State PSC · Hyderabad
           </p>
         </Reveal>
         <Reveal delay={180} y={24}>
@@ -36,10 +36,10 @@ export function HomeView() {
         </Reveal>
         <Reveal delay={320}>
           <p className="mx-auto mt-5 max-w-2xl text-[16.5px] leading-relaxed text-muted-foreground">
-            Coaching for UPSC CSE, TSPSC Group 1, APPSC and other State PSC
-            examinations — taught since 2022 from the S.R. Nagar and Knowledge
-            Park campuses in Hyderabad by Rohith Sir and an expert faculty
-            team, with a full test series and app-backed preparation.
+            Coaching for UPSC CSE, TGPSC Group 1, APPSC and other State PSC
+            examinations — taught since 2022 from the S.R. Nagar campus in
+            Hyderabad by Rohith Sir and an expert faculty team, with a full
+            test series and app-backed preparation.
           </p>
         </Reveal>
         <Reveal delay={470} y={14}>
@@ -79,7 +79,7 @@ export function HomeView() {
             {[
               {
                 word: 'Guide',
-                line: 'Rohith Sir leads the UPSC CSE programme with 10+ years of classroom experience, and every batch follows a planned academic calendar across the S.R. Nagar and Knowledge Park campuses.',
+                line: 'Rohith Sir leads the UPSC CSE programme with 10+ years of classroom experience, and every batch follows a planned academic calendar at the S.R. Nagar campus.',
               },
               {
                 word: 'Blend',
@@ -244,11 +244,11 @@ export function HomeView() {
           <Reveal y={16}>
             <Trophy className="mx-auto h-5 w-5 text-gold" aria-hidden />
             <h2 className="mx-auto mt-4 max-w-xl font-serif text-[clamp(1.7rem,3.6vw,2.4rem)] font-semibold leading-tight">
-              Begin at S.R. Nagar or Knowledge Park — start with a free demo week.
+              Begin at S.R. Nagar — start with a free demo week.
             </h2>
             <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-              Visit either campus, or call and WhatsApp +91 79813 09298 between
-              9 AM and 7 PM, Monday to Saturday.
+              Visit the campus at Surviba Towers, or call and WhatsApp +91
+              79813 09298 between 9 AM and 7 PM, Monday to Saturday.
             </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <Button size="lg" className="h-11" onClick={() => setView('path')}>

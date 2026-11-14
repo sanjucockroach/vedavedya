@@ -112,7 +112,7 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
   --font-sans: var(--font-sans-body), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-display), ui-serif, Georgia, serif;
+  --font-serif: var(--font-display), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-data), ui-monospace, monospace;
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
@@ -136,9 +136,9 @@
     font-feature-settings: "liga" 1, "kern" 1;
   }
   h1, h2, h3, h4 {
-    font-family: var(--font-display), ui-serif, Georgia, serif;
+    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
     text-wrap: balance;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.015em;
   }
   ::selection {
     background: color-mix(in srgb, var(--gold) 35%, transparent);
@@ -226,4 +226,14 @@
 }
 .globe-host canvas {
   display: block;
+}
+
+/* Fail-safe against stale-cache / broken-hydration outages: while the reveal
+   system has not armed itself (JS absent, errored, or an old bundle), every
+   scroll-reveal wrapper is forced visible — unlayered, so it outranks both
+   Tailwind layers and inline styles. A reveal bug must never be able to
+   hide content permanently. */
+html:not(.reveal-armed) .reveal-root {
+  opacity: 1 !important;
+  transform: none !important;
 }
