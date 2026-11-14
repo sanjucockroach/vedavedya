@@ -18,12 +18,13 @@ export function PathView() {
           Courses and fee structure
         </p>
         <h1 className="mt-3 max-w-2xl font-serif text-[clamp(1.9rem,4.4vw,3rem)] font-semibold leading-[1.1]">
-          One academy, every examination — from Class 9 foundation to the interview board
+          One academy, every examination — from the first free demo to the interview board
         </h1>
         <p className="mt-4 max-w-2xl text-[15.5px] leading-relaxed text-muted-foreground">
-          Every programme is taught by the Delhi-based faculty team across the
-          Durgakund and Lanka campuses, with regular mock tests, app-based digital
-          material and one-on-one mentoring built into the batch rhythm.
+          Every programme is taught by Rohith Sir and the expert faculty team
+          across the S.R. Nagar and Knowledge Park campuses, with a full test
+          series, app-based digital material and small capped batches built
+          into the rhythm. Start with the one-week free demo — online or offline.
         </p>
       </Reveal>
 
@@ -82,27 +83,26 @@ export function PathView() {
         </h2>
         <div className="mt-4 grid gap-6 text-sm leading-relaxed text-muted-foreground sm:grid-cols-3">
           <div>
-            <p className="font-medium text-foreground">Fee on enquiry</p>
+            <p className="font-medium text-foreground">Start with a free week</p>
             <p className="mt-1.5">
-              Fee structures are programme-specific and shared transparently by
-              the admissions desk — call, WhatsApp or visit either campus for
-              the exact schedule.
+              One week of demo classes — online or offline — without paying a
+              rupee. Sit through real teaching before you commit to a batch.
             </p>
           </div>
           <div>
-            <p className="font-medium text-foreground">Testing built in</p>
+            <p className="font-medium text-foreground">Listed fees, no surprises</p>
             <p className="mt-1.5">
-              Regular mock tests, including the GS SCORE offline test series,
-              and periodic performance evaluations are part of every
-              programme&apos;s rhythm — not an add-on.
+              As listed: UPSC CSE (Prelims + Mains) ₹60,000 and TSPSC Group 1
+              ₹25,000 for the regular 6-month programmes — the desk confirms
+              the current schedule for every other track.
             </p>
           </div>
           <div>
             <p className="font-medium text-foreground">Batch plans mapped same day</p>
             <p className="mt-1.5">
               Share your goal, stage and preferred timing at the desk; a batch
-              plan at Durgakund or Lanka is mapped for you the same day. Call
-              {` ${BRAND.phone}`} (8 AM – 9 PM).
+              plan at S.R. Nagar or Knowledge Park is mapped for you the same
+              day. Call{` ${BRAND.phone}`} (9 AM – 7 PM, Mon–Sat).
             </p>
           </div>
         </div>
@@ -123,12 +123,12 @@ export function PathView() {
           </h2>
         </div>
         <p className="mt-2 max-w-2xl text-sm leading-relaxed text-primary-foreground/85">
-          Dedicated batches cover civil services, judiciary, law and academic
-          entrances, teaching eligibility, defence and one-day government
-          examinations — offline at Durgakund or Lanka, or online.
+          Dedicated batches cover UPSC CSE and the state services of Telangana
+          and Andhra Pradesh — plus other State PSC examinations — offline at
+          S.R. Nagar or Knowledge Park, or online.
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
-          {['UPSC CSE', 'UPPSC', 'State PCS', 'Judiciary', 'CLAT', 'UGC NET/JRF', 'CUET', 'CTET', 'NDA', 'CDS', 'SSC', 'Banking', 'Railways'].map((e) => (
+          {['UPSC CSE', 'TSPSC Group 1', 'APPSC Group 1 & 2', 'State PSC', 'Prelims', 'Mains', 'CSAT', 'Interview', 'Test Series', 'Mock Interview'].map((e) => (
             <li
               key={e}
               className="rounded-full border border-primary-foreground/25 bg-primary-foreground/10 px-3.5 py-1.5 font-mono text-[12px] tracking-wide"

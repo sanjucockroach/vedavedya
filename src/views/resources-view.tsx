@@ -66,7 +66,7 @@ const SYLLABUS: Array<{ paper: string; units: string[] }> = [
   },
 ];
 
-const STORAGE_KEY = 'history-ias-syllabus-progress';
+const STORAGE_KEY = 'hias-syllabus-progress';
 
 interface GyanCard {
   id: string;
@@ -243,7 +243,7 @@ export function ResourcesView() {
           <h2 className="font-serif text-2xl font-semibold">Gyan cards</h2>
           <p className="mt-1.5 max-w-xl text-sm leading-relaxed text-muted-foreground">
             Pocket revision in card form. Click a card to flip it. The full deck
-            is shared in class and on the History IAS Academy app.
+            is shared in class and on the Hyderabad IAS Academy app.
           </p>
         </Reveal>
         <Reveal group gap={80} className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

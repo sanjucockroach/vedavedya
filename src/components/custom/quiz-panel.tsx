@@ -97,7 +97,7 @@ export function QuizPanel({ state, setState, onReveal, registerAnswer }: QuizPan
 
   useEffect(() => {
     try {
-      bestRef.current = Number(window.localStorage.getItem('history-ias-globe-quiz-best') ?? 0);
+      bestRef.current = Number(window.localStorage.getItem('hias-globe-quiz-best') ?? 0);
       if (bestRef.current > state.bestStreak) {
         setState((s) => ({ ...s, bestStreak: bestRef.current }));
       }
@@ -136,8 +136,8 @@ export function QuizPanel({ state, setState, onReveal, registerAnswer }: QuizPan
     const asked = [...state.askedIds, state.question?.targetId ?? ''];
     if (state.round >= QUIZ_ROUNDS) {
       try {
-        const best = Math.max(state.bestStreak, Number(window.localStorage.getItem('history-ias-globe-quiz-best') ?? 0));
-        window.localStorage.setItem('history-ias-globe-quiz-best', String(Math.max(best, state.streak)));
+        const best = Math.max(state.bestStreak, Number(window.localStorage.getItem('hias-globe-quiz-best') ?? 0));
+        window.localStorage.setItem('hias-globe-quiz-best', String(Math.max(best, state.streak)));
       } catch {
         /* noop */
       }
@@ -160,8 +160,8 @@ export function QuizPanel({ state, setState, onReveal, registerAnswer }: QuizPan
       const streak = s.streak + streakInc;
       const best = Math.max(s.bestStreak, streak);
       try {
-        const stored = Number(window.localStorage.getItem('history-ias-globe-quiz-best') ?? 0);
-        if (streak > stored) window.localStorage.setItem('history-ias-globe-quiz-best', String(streak));
+        const stored = Number(window.localStorage.getItem('hias-globe-quiz-best') ?? 0);
+        if (streak > stored) window.localStorage.setItem('hias-globe-quiz-best', String(streak));
       } catch {
         /* noop */
       }

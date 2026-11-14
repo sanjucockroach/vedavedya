@@ -31,7 +31,7 @@ export function ContactView() {
       setGoal('');
       setMessage('');
       toast.success('Noted locally. The admissions desk follows up on your call or WhatsApp message.', {
-        description: `For faster response, reach ${BRAND.phone} between 8 AM and 9 PM.`,
+        description: `For faster response, reach ${BRAND.phone} between 9 AM and 7 PM.`,
       });
     }, 600);
   };
@@ -41,7 +41,7 @@ export function ContactView() {
       <Reveal y={16}>
         <p className="font-mono text-[12px] uppercase tracking-[0.16em] text-gold-ink">Contact</p>
         <h1 className="mt-3 max-w-2xl font-serif text-[clamp(1.9rem,4.4vw,3rem)] font-semibold leading-[1.1]">
-          Reach the academy in Varanasi
+          Reach the academy in Hyderabad
         </h1>
         <p className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted-foreground">
           {BRAND.landmark}
@@ -89,7 +89,7 @@ export function ContactView() {
               </p>
             </div>
             <iframe
-              title={`Google Map — ${campus.name}, History IAS Academy, Varanasi`}
+              title={`Google Map — ${campus.name}, Hyderabad IAS Academy, Hyderabad`}
               src={`https://www.google.com/maps?q=${encodeURIComponent(campus.mapQuery)}&output=embed`}
               className="mt-auto h-56 w-full border-t border-border"
               loading="lazy"
@@ -123,13 +123,13 @@ export function ContactView() {
                   <SelectValue placeholder="Choose one" />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="upsc-cse">UPSC CSE (IAS / IPS)</SelectItem>
-                  <SelectItem value="uppsc-pcs">UPPSC / State PCS</SelectItem>
-                  <SelectItem value="judiciary-clat">PCS Judiciary / CLAT</SelectItem>
-                  <SelectItem value="entrance">UGC NET/JRF · CUET · CTET · CHS</SelectItem>
-                  <SelectItem value="defence">NDA / CDS (Defence)</SelectItem>
-                  <SelectItem value="one-day">SSC / Banking / Railways</SelectItem>
-                  <SelectItem value="foundation">Foundation (Classes 9–12)</SelectItem>
+                  <SelectItem value="upsc-cse">UPSC CSE (IAS / IPS / IFS)</SelectItem>
+                  <SelectItem value="tspsc">TSPSC Group 1</SelectItem>
+                  <SelectItem value="appsc">APPSC Group 1 & 2</SelectItem>
+                  <SelectItem value="state-psc">Other State PSC</SelectItem>
+                  <SelectItem value="test-series">Test Series & Answer Writing</SelectItem>
+                  <SelectItem value="mock-interview">Mock Interview Guidance</SelectItem>
+                  <SelectItem value="free-demo">Free Demo Week</SelectItem>
                 </SelectContent>
               </Select>
             </div>
@@ -152,7 +152,7 @@ export function ContactView() {
           <p className="text-[12.5px] leading-relaxed text-muted-foreground">
             This preview stores your note on this device only, no data leaves your browser.
             For admissions and fee schedules, call or WhatsApp {BRAND.phone}, or visit
-            either campus between 8 AM and 9 PM.
+            either campus between 9 AM and 7 PM.
           </p>
         </form>
         </Reveal>

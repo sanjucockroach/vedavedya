@@ -1,4 +1,4 @@
-// Ecology and protected areas layer for the History IAS Geo Atlas.
+// Ecology and protected areas layer for the Hyderabad IAS Geo Atlas.
 // 17 entries (14 India, 3 world) curated for UPSC 2025-26, with Ramsar, tiger reserve and biosphere hooks.
 // Coordinates are decimal degrees; large landscapes use a representative anchor point.
 import type { GeoPoint } from '../types';

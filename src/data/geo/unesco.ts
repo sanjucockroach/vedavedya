@@ -1,4 +1,4 @@
-// UNESCO World Heritage layer for the History IAS Geo Atlas.
+// UNESCO World Heritage layer for the Hyderabad IAS Geo Atlas.
 // 17 entries (9 India, 8 world) curated for UPSC 2025-26, with inscription years and criteria.
 // Coordinates are decimal degrees; serial and natural sites use a representative anchor point.
 import type { GeoPoint } from '../types';

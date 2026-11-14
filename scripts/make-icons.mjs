@@ -1,5 +1,5 @@
 /**
- * Builds the History IAS Academy favicon set from public/brand/logo.png.
+ * Builds the Hyderabad IAS Academy favicon set from public/brand/logo-mark.png.
  * - public/brand/favicon.ico      (16/32/48, PNG-compressed ICO entries)
  * - public/brand/icon-192.png
  * - public/brand/icon-512.png
@@ -12,7 +12,7 @@ import sharp from 'sharp';
 import { mkdirSync, writeFileSync, copyFileSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const SRC = resolve('public/brand/logo.png');
+const SRC = resolve('public/brand/logo-mark.png');
 const OUT_DIR = resolve('public/brand');
 mkdirSync(OUT_DIR, { recursive: true });
 

@@ -23,11 +23,11 @@ export function SiteHeader() {
         <button
           onClick={() => setView('home')}
           className="flex items-center gap-3 rounded-md focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background"
-          aria-label="Go to History IAS Academy home"
+          aria-label="Go to Hyderabad IAS Academy home"
         >
           <Image
-            src="/brand/logo.png"
-            alt="History IAS Academy crest: navy ring and red disc with the white HA monogram"
+            src="/brand/logo-mark.png"
+            alt="Hyderabad IAS Academy mark: espresso-brown and red disc with the H monogram and two-tone dot"
             width={40}
             height={40}
             className="h-10 w-10 rounded-full ring-1 ring-gold/60"
@@ -35,10 +35,10 @@ export function SiteHeader() {
           />
           <span className="text-left leading-tight">
             <span className="block font-serif text-[17px] font-semibold tracking-tight">
-              History IAS Academy
+              Hyderabad IAS Academy
             </span>
             <span className="block font-mono text-[10px] tracking-[0.14em] text-muted-foreground">
-              BECOME AN IAS · SINCE 2007
+              INSTITUTE FOR CIVIL ASPIRANTS · EST. 2022
             </span>
           </span>
         </button>
@@ -109,9 +109,9 @@ export function SiteHeader() {
                 ))}
               </nav>
               <p className="mt-6 border-t border-border pt-4 font-mono text-[11px] leading-relaxed text-muted-foreground">
-                Durgakund · Bhelupur, Varanasi – 221005
+                Surviba Towers, S.R. Nagar, Hyderabad – 500038
                 <br />
-                Two campuses · 8 AM – 9 PM, all days
+                Two campuses · Mon–Sat, 9 AM – 7 PM
               </p>
             </SheetContent>
           </Sheet>

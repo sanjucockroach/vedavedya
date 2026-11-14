@@ -1,4 +1,4 @@
-// Ports layer for the History IAS Geo Atlas.
+// Ports layer for the Hyderabad IAS Geo Atlas.
 // 22 entries (12 India, 10 world) curated for UPSC Prelims and Mains, 2025-26 current affairs.
 // Coordinates are decimal degrees; quiz logic uses haversine distance on these values.
 import type { GeoPoint } from '../types';

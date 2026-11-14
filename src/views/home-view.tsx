@@ -26,20 +26,20 @@ export function HomeView() {
       <section className="mx-auto max-w-6xl px-4 pb-16 pt-14 text-center sm:px-6 sm:pt-20 lg:pt-24">
         <Reveal delay={60} y={14}>
           <p className="font-mono text-[12px] uppercase tracking-[0.16em] text-gold-ink">
-            UPSC · UPPSC &amp; State PCS · Judiciary · Defence · Varanasi
+            UPSC CSE · TSPSC · APPSC · State PSC · Hyderabad
           </p>
         </Reveal>
         <Reveal delay={180} y={24}>
           <h1 className="mx-auto mt-4 max-w-3xl font-serif text-[clamp(2.1rem,5.2vw,3.6rem)] font-semibold leading-[1.08]">
-            Your Pathway to IAS, PCS, and UPSC Success.
+            Your Pathway to Civil Services Success.
           </h1>
         </Reveal>
         <Reveal delay={320}>
           <p className="mx-auto mt-5 max-w-2xl text-[16.5px] leading-relaxed text-muted-foreground">
-            Coaching for UPSC CSE, UPPSC and State PCS, judiciary, entrance and
-            defence examinations — taught since April 2007 from the Durgakund and
-            Lanka BHU Road campuses in Varanasi, by a Delhi-based faculty team,
-            with hybrid learning on the History IAS Academy app.
+            Coaching for UPSC CSE, TSPSC Group 1, APPSC and other State PSC
+            examinations — taught since 2022 from the S.R. Nagar and Knowledge
+            Park campuses in Hyderabad by Rohith Sir and an expert faculty
+            team, with a full test series and app-backed preparation.
           </p>
         </Reveal>
         <Reveal delay={470} y={14}>
@@ -56,42 +56,42 @@ export function HomeView() {
         </Reveal>
         <Reveal delay={640} y={12}>
           <p className="mx-auto mt-8 max-w-xl font-serif text-[15px] italic leading-relaxed text-foreground/70">
-            &ldquo;Become an IAS.&rdquo; — the promise written on our crest.
+            &ldquo;Institute for Civil Aspirants — IAS | IPS | IFS.&rdquo;
             <span className="mt-1 block font-mono text-[11px] not-italic tracking-wide text-muted-foreground">
-              HISTORY IAS ACADEMY · SINCE 2007
+              HYDERABAD IAS ACADEMY · SINCE 2022
             </span>
           </p>
         </Reveal>
       </section>
 
-      {/* The History IAS method */}
+      {/* The Hyderabad IAS method */}
       <section className="border-y border-border bg-card/50">
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
           <div className="flex flex-wrap items-baseline justify-between gap-3">
             <h2 className="font-serif text-[clamp(1.6rem,3.4vw,2.2rem)] font-semibold">
-              The History IAS method
+              The Hyderabad IAS method
             </h2>
             <p className="font-mono text-[12px] uppercase tracking-[0.14em] text-muted-foreground">
-              Officer-disciplined, exam-honest, app-backed
+              Expert-taught, exam-honest, app-backed
             </p>
           </div>
           <Reveal group gap={110} className="mt-8 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-4">
             {[
               {
                 word: 'Guide',
-                line: 'Managed under Rudra Raj and taught by a Delhi-based faculty team, every batch follows a planned academic calendar across the Durgakund and Lanka campuses.',
+                line: 'Rohith Sir leads the UPSC CSE programme with 10+ years of classroom experience, and every batch follows a planned academic calendar across the S.R. Nagar and Knowledge Park campuses.',
               },
               {
                 word: 'Blend',
-                line: 'Attend offline in Varanasi or study online through the History IAS Academy app — digital tests and notes keep preparation continuous between classes.',
+                line: 'Attend offline in Hyderabad or study online through the Hyderabad IAS Academy app — live classes, 1,500+ recorded sessions and digital tests keep preparation continuous.',
               },
               {
                 word: 'Test',
-                line: 'Regular mock tests, including the GS SCORE offline test series, with periodic performance evaluations that show exactly where the marks leak.',
+                line: 'A complete test series with evaluated answer writing runs through every programme, ending in mock interviews conducted on real panels with DAF-based feedback.',
               },
               {
                 word: 'Mentor',
-                line: 'One-on-one mentoring and doubt-clearing sessions for every aspirant, with special defence guidance from Brigadier Vijay Sagar Dheman for NDA and CDS.',
+                line: 'Batches capped near 35–40 students mean the faculty know your name and your weak papers — doubts get answered in class, and mentoring adjusts the plan each week.',
               },
             ].map((item, i) => (
               <div key={item.word} className={i > 0 ? 'lg:border-l lg:border-border lg:pl-10' : ''}>
@@ -133,7 +133,7 @@ export function HomeView() {
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <Reveal>
             <h2 className="max-w-2xl font-serif text-[clamp(1.6rem,3.4vw,2.2rem)] font-semibold leading-tight">
-              Ten reasons aspirants choose History IAS Academy
+              Ten reasons aspirants choose Hyderabad IAS Academy
             </h2>
           </Reveal>
           <Reveal group gap={70} as="ol" className="mt-10 grid gap-x-12 gap-y-5 sm:grid-cols-2">
@@ -244,11 +244,11 @@ export function HomeView() {
           <Reveal y={16}>
             <Trophy className="mx-auto h-5 w-5 text-gold" aria-hidden />
             <h2 className="mx-auto mt-4 max-w-xl font-serif text-[clamp(1.7rem,3.6vw,2.4rem)] font-semibold leading-tight">
-              Become an IAS — begin at Durgakund or Lanka.
+              Begin at S.R. Nagar or Knowledge Park — start with a free demo week.
             </h2>
             <p className="mx-auto mt-3 max-w-md text-sm leading-relaxed text-muted-foreground">
-              Visit either campus, or call and WhatsApp +91 81880 10990 between
-              8 AM and 9 PM, any day of the week.
+              Visit either campus, or call and WhatsApp +91 79813 09298 between
+              9 AM and 7 PM, Monday to Saturday.
             </p>
             <div className="mt-7 flex flex-wrap justify-center gap-3">
               <Button size="lg" className="h-11" onClick={() => setView('path')}>

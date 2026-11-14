@@ -19,24 +19,25 @@ export function AboutView() {
               About the academy
             </p>
             <h1 className="mt-3 font-serif text-[clamp(1.9rem,4.4vw,3rem)] font-semibold leading-[1.1]">
-              Nearly two decades of IAS, PCS and UPSC teaching in Varanasi
+              Hyderabad's institute for civil aspirants — IAS, IPS and IFS
             </h1>
           </Reveal>
           <Reveal delay={140} className="mt-6 space-y-4 text-[15.5px] leading-relaxed text-muted-foreground">
             <p>
-              History IAS Academy was established in {BRAND.establishedNote} with one
-              promise written on its crest: {BRAND.crestMotto}. Managed under Rudra
-              Raj and taught by a Delhi-based faculty team, the academy runs
-              comprehensive programmes for UPSC CSE, UPPSC and State PCS, judiciary,
-              entrance, defence and one-day government examinations — so that
+              Hyderabad IAS Academy was established in {BRAND.establishedNote} with one
+              identity written into its name: {BRAND.crestMotto.toLowerCase()} — IAS, IPS
+              and IFS. Led by Rohith Sir, whose UPSC classroom experience spans more
+              than a decade, the academy runs comprehensive programmes for UPSC CSE,
+              TSPSC Group 1, APPSC and other State PSC examinations — so that
               preparation is a timetable, not a slogan.
             </p>
             <p>
               The academy is built for real schedules. Offline classrooms run at the
-              Durgakund and Lanka campuses, online classes and digital tests travel on
-              the History IAS Academy app, and the quiet study environment near BHU
-              keeps long hours productive. Mock tests, evaluations and one-on-one
-              mentoring carry every batch from foundation to the interview board.
+              S.R. Nagar and Knowledge Park campuses, live classes and 1,500+ recorded
+              sessions travel on the Hyderabad IAS Academy app, and the campus at
+              Surviba Towers sits about 60 metres from S.R. Nagar metro. A full test
+              series, DAF-based mock interviews and hostel assistance for residential
+              aspirants carry every batch from the first demo week to the interview board.
             </p>
           </Reveal>
 
@@ -57,25 +58,25 @@ export function AboutView() {
             <figure className="overflow-hidden rounded-xl border border-border bg-card">
               <Image
                 src="/brand/smart-classroom.png"
-                alt="Air-conditioned smart classroom at History IAS Academy: whiteboard and projector on a deep navy wall, tiered desks"
+                alt="Smart classroom at Hyderabad IAS Academy: whiteboard and projector on an espresso-brown wall, tiered desks"
                 width={864}
                 height={1152}
                 className="h-56 w-full object-cover object-top"
               />
               <figcaption className="border-t border-border p-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                Air-conditioned smart classrooms · both campuses
+                Interactive classrooms · 60 m from S.R. Nagar metro
               </figcaption>
             </figure>
             <figure className="overflow-hidden rounded-xl border border-border bg-card">
               <Image
                 src="/brand/study-hall.png"
-                alt="Quiet study hall at History IAS Academy near BHU: long reading desks with lamps and bookshelves"
+                alt="Quiet study hall at Hyderabad IAS Academy: long reading desks with lamps and bookshelves"
                 width={1152}
                 height={864}
                 className="h-56 w-full object-cover"
               />
               <figcaption className="border-t border-border p-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
-                Quiet study environment near BHU
+                Study spaces at Surviba Towers & Knowledge Park
               </figcaption>
             </figure>
           </Reveal>
@@ -97,10 +98,10 @@ export function AboutView() {
             <dl className="mt-4 space-y-3 text-sm">
               {[
                 ['Established', BRAND.establishedNote],
-                ['Campuses', 'Durgakund (Bhelupur) & Lanka BHU Road'],
-                ['Learning', 'Hybrid — offline + History IAS Academy app'],
-                ['Testing', 'Regular mocks · GS SCORE offline series'],
-                ['Mentoring', 'One-on-one & doubt-clearing sessions'],
+                ['Campuses', 'S.R. Nagar (Surviba Towers) & Knowledge Park'],
+                ['Learning', 'Hybrid — offline + Hyderabad IAS Academy app'],
+                ['Testing', 'Full test series · evaluated answer writing'],
+                ['Interviews', 'DAF-based mock panels with feedback'],
                 ['Rating', `${BRAND.rating.score}/5 from ${BRAND.rating.count} students`],
               ].map(([k, v]) => (
                 <div key={k} className="flex items-start justify-between gap-4 border-b border-border pb-2.5 last:border-0">
@@ -146,8 +147,8 @@ export function AboutView() {
               The Mentor Board
             </p>
             <p className="mt-1.5 text-sm leading-relaxed text-primary-foreground/80">
-              Managed under Rudra Raj and taught by a Delhi-based faculty team,
-              with Brigadier Vijay Sagar Dheman guiding defence aspirants.
+              Led by Rohith Sir — 10+ years of UPSC classroom experience — with
+              mock interviews on real panels for interview-stage aspirants.
             </p>
             <p className="mt-4 border-t border-primary-foreground/20 pt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-primary-foreground/60">
               {LEADERSHIP.academy}

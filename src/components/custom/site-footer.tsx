@@ -35,10 +35,11 @@ export function SiteFooter() {
             {BRAND.crestMotto} · Since {BRAND.established}
           </p>
           <p className="mt-2 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            {BRAND.tagline}. Established in {BRAND.establishedNote} at Durgakund,
-            Varanasi, the academy prepares aspirants for UPSC CSE, State PCS,
-            judiciary, entrance, defence and one-day government examinations
-            across its Durgakund and Lanka BHU Road campuses.
+            {BRAND.tagline}. Established in {BRAND.establishedNote} at S.R. Nagar,
+            Hyderabad, the academy prepares aspirants for UPSC CSE, TSPSC, APPSC
+            and other State PSC examinations — with a full test series, mock
+            interview panels and the Hyderabad IAS Academy app — across its
+            S.R. Nagar and Knowledge Park campuses.
           </p>
           <a
             href={BRAND.app.storeUrl}
@@ -77,11 +78,11 @@ export function SiteFooter() {
             <li className="flex items-start gap-2">
               <MapPin className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
               <span>
-                <span className="font-medium text-foreground/85">Durgakund Campus:</span>{' '}
+                <span className="font-medium text-foreground/85">S.R. Nagar Campus:</span>{' '}
                 {BRAND.addressLine1} {BRAND.addressLine2} {BRAND.addressLine3}
                 <br />
-                <span className="font-medium text-foreground/85">Lanka Center:</span> First
-                Floor, Lanka BHU Road, Ravidas Gate Chauraha, Varanasi – 221005
+                <span className="font-medium text-foreground/85">Knowledge Park Campus:</span> Knowledge
+                Park, Hyderabad, Telangana – 500081
               </span>
             </li>
             <li className="flex items-center gap-2">
@@ -103,7 +104,7 @@ export function SiteFooter() {
                   href={`tel:${BRAND.campuses[1].phone.replace(/\s/g, '')}`}
                   className="rounded-sm hover:text-foreground hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-ring"
                 >
-                  {BRAND.campuses[1].phone} (Lanka)
+                  {BRAND.campuses[1].phone} (Knowledge Park)
                 </a>
               </span>
             </li>

@@ -1,9 +1,12 @@
-# NIASA Rebuild Worklog
+# Hyderabad IAS Academy — Build Worklog
 
-Project: Nagarjuna IAS Academy (nagarjunaiasacademy.in) professional rebuild
-Repo: https://github.com/sanjucockroach/nagarjunaiasacademy.git (branch: main)
-Stack: Next.js 16 App Router, TypeScript, Tailwind 4, shadcn/ui, globe.gl + three.js
+Project: Hyderabad IAS Academy (HIAS) professional platform
+Repo: https://github.com/sanjucockroach/hyderabadiasacademy.git (branch: main)
+Stack: Next.js 16 App Router, TypeScript, Tailwind 4, shadcn/ui, globe.gl + three.js, anime.js
 Rule: Every agent MUST read this file before working and append its section after finishing.
+Historical entries below are retained as the project changelog (Nagarjuna → Future Leaders → History IAS → Hyderabad IAS).
+
+---
 
 ---
 Task ID: 0
@@ -210,3 +213,21 @@ Stage Summary:
 - Chatbot: floating crest button pops in with an outBack spring; panel springs open from its bottom-right origin (scale .93->1, y 18->0, outCubic); newest bubble and typing indicator glide in; reduced motion respected
 - Removed the now-unused .stagger CSS block; .view-enter CSS retained for hash-route swaps; 5 files with stray +x modes normalised
 - Verified in browser: favicon link tags + byte hashes, hero entrance and mid-animation states, tab-switch stagger replay, chatbot E2E (fee intent + wa.me CTA), atlas canvas + 8 toggles, 8 course cards revealed, 2 contact maps, mobile 390px hero + FAB, footer flush (6681==6681); lint clean, console clean
+
+---
+Task ID: HIAS-1
+Agent: orchestrator (main)
+Task: Full rebrand to Hyderabad IAS Academy (repo: sanjucockroach/hyderabadiasacademy.git)
+
+Work Log:
+- Researched the academy via official sources (hyderabadiasacademy.com snippets, Justdial, Instagram @hyderabadias, Facebook page, course-fee listings): HIAS, Estd 2022, Rohith Sir 10+ yrs, Surviba Towers 247/3RT near Umesh Chandra Statue, S.R. Nagar, Hyderabad 500038 (~60 m from metro), Knowledge Park campus 500081, phones 79813 09298 / 62816 89130 / 99887 76655, email support@hiasacademy.com, Mon-Sat 9-7, Justdial 5.0 (200+ reviews), 1-week free demo, listed fees UPSC (Pre+Mains) 60k & TSPSC Gr1 25k, bilingual English-Telugu, ~35-40 batch cap, hostel assistance, 1500+ video sessions.
+- Logo: client-supplied HIAS mark uploaded; cropped circle mark (250x250) to public/brand/logo-mark.png; full logo to public/brand/logo.png; regenerated favicon.ico (16/32/48), favicon-16/32/48.png, icon-192/512, apple-touch-icon via scripts/make-icons.mjs (now sources logo-mark.png).
+- Theme: globals.css tokens re-painted from logo palette — espresso #381818 primary, logo red #e81828 secondary, warm paper background; dark mode re-derived; layout.tsx metadata rewritten (title/description/keywords/OG/themeColor #381818, metadataBase hyderabadiasacademy.vercel.app).
+- site.ts fully rewritten: BRAND (name/tagline/contacts/campuses/social/app/rating), LEARN_PILLARS, WHY_CHOOSE (10), AUDIENCES, TESTIMONIALS (6), FAQS (10), LEADERSHIP (Rohith Sir), ABOUT_FEATURES.
+- types.ts COURSE_CATALOG rebuilt to 8 HIAS programmes with real listed fees (UPSC 60k / TSPSC 25k as listed; APPSC, other PSC, free demo, test series, mock interview, hostel).
+- chatbot.ts rewritten: 17 intents (courses/fees/free-demo/campuses/timings/contact/admission/upsc/tspsc/appsc-state/app/tests/mentoring/facilities/rating/faculty/greeting), same deterministic local matcher, WhatsApp hand-off to wa.me/917981309298.
+- Views rebranded: home (hero/method/ten-reasons/CTA), path (intro, fee policy incl. listed fees, exam chips), about (story/at-a-glance/mentor board/captions), contact (heading, form select options, map titles), resources (app name, storage key), header (logo-mark + subline INSTITUTE FOR CIVIL ASPIRANTS - EST. 2022 + mobile sheet), footer (campus/phone/description), cart-drawer WhatsApp line, ai-chatbot (labels + logo-mark).
+- Current affairs refreshed to 2026-11-14 (today) / 11-13 / 11-12: 12 items across 8 categories, 7 PIB-grounded (Children's Day, DLC nation-wide launch, EMRS President interaction, food security in-depth, NBS Rabi 2026, critical-minerals capex 2814cr, BESS VGF 14500cr) + sports (Dakar YOG boxing golds), economy (CPI 6.09%), S&T (upgraded PSLV third stage), defence (IAF commanders' meet), trade fair (45th IITF). Old 11-09/10/11 files deleted.
+- Purge: grep sweep across src/ scripts/ README/worklog — zero remaining History IAS/Nagarjuna/Varanasi/Durgakund/Lanka/Rudra/Dheman/GS SCORE brand strings (Sri Lanka & Ganga-via-Varanasi geo content retained as legitimate syllabus material).
+- Verification: lint clean; agent-browser full-page screenshots + VLM audit on all views; console/errors clean; chatbot, reveals, accordion, cart verified.
+- Git: remote switched to https://github.com/sanjucockroach/hyderabadiasacademy.git; committed and pushed to main.

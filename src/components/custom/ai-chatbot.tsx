@@ -152,13 +152,13 @@ export function AIChatbot() {
           type="button"
           onClick={openPanel}
           ref={fabRef}
-          aria-label="Open the History IAS assistant"
+          aria-label="Open the Hyderabad IAS assistant"
           aria-expanded={open}
           className="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center overflow-hidden rounded-full bg-primary shadow-lg ring-2 ring-gold/40 transition-transform duration-150 hover:scale-105"
         >
           <Image
-            src="/brand/logo.png"
-            alt="History IAS Academy assistant"
+            src="/brand/logo-mark.png"
+            alt="Hyderabad IAS Academy assistant"
             width={56}
             height={56}
             className="h-14 w-14 rounded-full object-cover"
@@ -171,13 +171,13 @@ export function AIChatbot() {
           ref={panelRef}
           role="dialog"
           aria-modal="false"
-          aria-label="History IAS assistant chat"
+          aria-label="Hyderabad IAS assistant chat"
           className="fixed bottom-[5.5rem] right-5 z-40 flex h-[min(70vh,560px)] w-[min(92vw,380px)] flex-col overflow-hidden rounded-xl border border-border bg-card shadow-2xl"
         >
           {/* Header */}
           <div className="flex items-center gap-3 bg-primary px-4 py-3 text-primary-foreground">
             <Image
-              src="/brand/logo.png"
+              src="/brand/logo-mark.png"
               alt=""
               width={36}
               height={36}
@@ -185,7 +185,7 @@ export function AIChatbot() {
             />
             <div className="min-w-0 flex-1">
               <p className="font-serif text-[15px] font-semibold leading-tight">
-                History IAS Assistant
+                Hyderabad IAS Assistant
               </p>
               <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary-foreground/70">
                 Instant answers · runs locally

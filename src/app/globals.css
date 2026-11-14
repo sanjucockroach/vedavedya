@@ -4,80 +4,80 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* History IAS Academy tokens: crest navy ink on warm paper,
-     crest red accent. See design.md */
-  --background: #faf9f3;
-  --foreground: #181a2e;
+  /* Hyderabad IAS Academy tokens: logo espresso-brown ink on warm paper,
+     logo red accent. See design.md */
+  --background: #faf8f4;
+  --foreground: #221410;
   --card: #ffffff;
-  --card-foreground: #181a2e;
+  --card-foreground: #221410;
   --popover: #ffffff;
-  --popover-foreground: #181a2e;
-  --primary: #13157e;
-  --primary-foreground: #f1f2fd;
-  --secondary: #c01111;
+  --popover-foreground: #221410;
+  --primary: #381818;
+  --primary-foreground: #fbf1ef;
+  --secondary: #e81828;
   --secondary-foreground: #fdf3f3;
-  --muted: #eceade;
-  --muted-foreground: #5b5e70;
-  --accent: #ececf9;
-  --accent-foreground: #181a2e;
+  --muted: #f0e9df;
+  --muted-foreground: #6d5f58;
+  --accent: #f7ece8;
+  --accent-foreground: #221410;
   --destructive: #b3382c;
   --destructive-foreground: #fdf6f4;
-  --border: #e1dfd1;
-  --input: #d8d6c7;
-  --ring: #13157e;
-  --gold: #c14e33;
-  --gold-ink: #96361f;
+  --border: #e6ded0;
+  --input: #d9d0bf;
+  --ring: #381818;
+  --gold: #c13a2a;
+  --gold-ink: #9e2b20;
   --radius: 0.75rem;
-  --chart-1: #13157e;
-  --chart-2: #c01111;
-  --chart-3: #c14e33;
+  --chart-1: #381818;
+  --chart-2: #e81828;
+  --chart-3: #c13a2a;
   --chart-4: #b08a2e;
-  --chart-5: #3f5aa8;
-  --sidebar: #f1f0e5;
-  --sidebar-foreground: #181a2e;
-  --sidebar-primary: #13157e;
-  --sidebar-primary-foreground: #f1f2fd;
-  --sidebar-accent: #ececf9;
-  --sidebar-accent-foreground: #181a2e;
-  --sidebar-border: #e1dfd1;
-  --sidebar-ring: #13157e;
+  --chart-5: #a8443a;
+  --sidebar: #f2ecdf;
+  --sidebar-foreground: #221410;
+  --sidebar-primary: #381818;
+  --sidebar-primary-foreground: #fbf1ef;
+  --sidebar-accent: #f7ece8;
+  --sidebar-accent-foreground: #221410;
+  --sidebar-border: #e6ded0;
+  --sidebar-ring: #381818;
 }
 
 .dark {
-  --background: #0f1125;
-  --foreground: #e7e9f6;
-  --card: #161936;
-  --card-foreground: #e7e9f6;
-  --popover: #161936;
-  --popover-foreground: #e7e9f6;
-  --primary: #a9b0f5;
-  --primary-foreground: #10122b;
-  --secondary: #e07a7a;
+  --background: #171009;
+  --foreground: #f3e7e0;
+  --card: #221813;
+  --card-foreground: #f3e7e0;
+  --popover: #221813;
+  --popover-foreground: #f3e7e0;
+  --primary: #efb3ab;
+  --primary-foreground: #22100c;
+  --secondary: #ef7d74;
   --secondary-foreground: #2a0d0d;
-  --muted: #1d2140;
-  --muted-foreground: #a6abcf;
-  --accent: #232752;
-  --accent-foreground: #e7e9f6;
+  --muted: #2a1e17;
+  --muted-foreground: #bca69c;
+  --accent: #33241c;
+  --accent-foreground: #f3e7e0;
   --destructive: #e06c5f;
   --destructive-foreground: #1a0f0d;
-  --border: #2a2f57;
-  --input: #2a2f57;
-  --ring: #a9b0f5;
-  --gold: #e8956d;
-  --gold-ink: #eaa27f;
-  --chart-1: #a9b0f5;
-  --chart-2: #e07a7a;
-  --chart-3: #e8956d;
+  --border: #3d2c22;
+  --input: #3d2c22;
+  --ring: #efb3ab;
+  --gold: #eda598;
+  --gold-ink: #f2b3a6;
+  --chart-1: #efb3ab;
+  --chart-2: #ef7d74;
+  --chart-3: #eda598;
   --chart-4: #d8b45e;
-  --chart-5: #7d93e0;
-  --sidebar: #131631;
-  --sidebar-foreground: #e7e9f6;
-  --sidebar-primary: #a9b0f5;
-  --sidebar-primary-foreground: #10122b;
-  --sidebar-accent: #232752;
-  --sidebar-accent-foreground: #e7e9f6;
-  --sidebar-border: #2a2f57;
-  --sidebar-ring: #a9b0f5;
+  --chart-5: #d98a7f;
+  --sidebar: #1d140e;
+  --sidebar-foreground: #f3e7e0;
+  --sidebar-primary: #efb3ab;
+  --sidebar-primary-foreground: #22100c;
+  --sidebar-accent: #33241c;
+  --sidebar-accent-foreground: #f3e7e0;
+  --sidebar-border: #3d2c22;
+  --sidebar-ring: #efb3ab;
 }
 
 @theme inline {
@@ -202,7 +202,7 @@
     letter-spacing: 0.18em;
     font-weight: 500;
   }
-  /* Hairline double rule used as brand motif (echoes the crest ring) */
+  /* Hairline double rule used as brand motif (echoes the logo disc) */
   .rule-ring {
     border-top: 1px solid color-mix(in srgb, var(--gold) 55%, transparent);
     position: relative;

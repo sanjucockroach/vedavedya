@@ -25,21 +25,22 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://historyiasacademy.vercel.app'),
+  metadataBase: new URL('https://hyderabadiasacademy.vercel.app'),
   title: {
-    default: 'History IAS Academy | UPSC, PCS, Judiciary & Defence Coaching, Varanasi',
-    template: '%s | History IAS Academy',
+    default: 'Hyderabad IAS Academy | UPSC CSE, TSPSC & APPSC Coaching, SR Nagar',
+    template: '%s | Hyderabad IAS Academy',
   },
   description:
-    'History IAS Academy, Varanasi — teaching since April 2007. Comprehensive UPSC CSE (IAS/IPS Prelims, Mains & Interview), UPPSC / State PCS, PCS Judiciary, CLAT, UGC NET/JRF, CUET, CTET, CHS entrance, NDA and CDS coaching from the Durgakund and Lanka BHU Road campuses. Hybrid learning on the History IAS Academy app, GS SCORE offline test series and one-on-one mentoring. Your Pathway to IAS, PCS, and UPSC Success.',
+    'Hyderabad IAS Academy (HIAS), S.R. Nagar, Hyderabad — teaching since 2022. UPSC CSE (Prelims + Mains, integrated), TSPSC Group 1, APPSC Group 1 & 2 and other State PSC batches led by Rohith Sir (10+ years), with a full test series, DAF-based mock interviews, bilingual English–Telugu teaching, hostel assistance and the Hyderabad IAS Academy app. One-week free demo classes — online or offline.',
   keywords: [
-    'UPSC coaching Varanasi',
-    'IAS academy Varanasi',
-    'UPPSC PCS coaching Varanasi',
-    'NDA CDS coaching Varanasi',
-    'PCS Judiciary CLAT coaching BHU',
-    'CUET CTET UGC NET coaching Varanasi',
-    'History IAS Academy',
+    'UPSC coaching Hyderabad',
+    'IAS academy Hyderabad',
+    'TSPSC Group 1 coaching SR Nagar',
+    'APPSC coaching Hyderabad',
+    'UPSC coaching near SR Nagar metro',
+    'Hyderabad IAS Academy HIAS',
+    'Rohith sir UPSC coaching Hyderabad',
+    'free demo UPSC classes Hyderabad',
   ],
   icons: {
     icon: [
@@ -51,16 +52,16 @@ export const metadata: Metadata = {
     apple: '/brand/apple-touch-icon.png?v=2',
   },
   openGraph: {
-    title: 'History IAS Academy',
+    title: 'Hyderabad IAS Academy',
     description:
-      'Your Pathway to IAS, PCS, and UPSC Success. Since April 2007 · Durgakund & Lanka BHU Road, Varanasi.',
+      'Institute for Civil Aspirants — IAS | IPS | IFS. Since 2022 · Surviba Towers, S.R. Nagar & Knowledge Park, Hyderabad.',
     images: ['/brand/logo.png'],
     type: 'website',
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: '#13157e',
+  themeColor: '#381818',
   width: 'device-width',
   initialScale: 1,
 };
