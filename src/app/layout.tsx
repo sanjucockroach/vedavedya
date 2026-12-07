@@ -1,21 +1,22 @@
 import type { Metadata, Viewport } from 'next';
-import { Libre_Franklin, Public_Sans, IBM_Plex_Mono } from 'next/font/google';
+import { Crimson_Text, Inter, IBM_Plex_Mono } from 'next/font/google';
 import './globals.css';
 import { Providers } from '@/components/custom/providers';
 
-/* Officer-grade pairing: Libre Franklin (USWDS government display face) for
-   headings, Public Sans (federal design system body face) for prose, IBM Plex
-   Mono for data/dates. Neutral, authoritative, screen-first. */
-const display = Libre_Franklin({
+/* The vedavedya.com pairing: Crimson Text (scholarly serif display) for
+   headings, Inter for prose and interface. Small-caps eyebrow labels and
+   gold rules carry the editorial rhythm. */
+const display = Crimson_Text({
   subsets: ['latin'],
-  weight: ['500', '600', '700', '800'],
+  weight: ['400', '600', '700'],
+  style: ['normal', 'italic'],
   variable: '--font-display',
   display: 'swap',
 });
 
-const sans = Public_Sans({
+const sans = Inter({
   subsets: ['latin'],
-  weight: ['400', '500', '600'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-sans-body',
   display: 'swap',
 });
@@ -28,43 +29,52 @@ const mono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://hyderabadiasacademy.vercel.app'),
+  metadataBase: new URL('https://vedavedya.com'),
   title: {
-    default: 'Hyderabad IAS Academy | UPSC CSE, TGPSC & APPSC Coaching, SR Nagar',
-    template: '%s | Hyderabad IAS Academy',
+    default: 'VEDA VEDYA | Knowledge Worth Knowing',
+    template: '%s | VEDA VEDYA',
   },
   description:
-    'Hyderabad IAS Academy (HIAS), S.R. Nagar, Hyderabad — teaching since 2022. UPSC CSE (Prelims + Mains, integrated), TGPSC Group 1, APPSC Group 1 & 2 and other State PSC batches led by Rohith Sir (10+ years), with a full test series, DAF-based mock interviews, bilingual English–Telugu teaching, hostel assistance and the Hyderabad IAS Academy app. One-week free demo classes — online or offline.',
+    'UPSC preparation built on administrative thinking — not memorisation. Train judgment that converts knowledge into marks. It is Judgment, Not Just Knowledge.',
   keywords: [
-    'UPSC coaching Hyderabad',
-    'IAS academy Hyderabad',
-    'TGPSC Group 1 coaching SR Nagar',
-    'APPSC coaching Hyderabad',
-    'UPSC coaching near SR Nagar metro',
-    'Hyderabad IAS Academy HIAS',
-    'Rohith sir UPSC coaching Hyderabad',
-    'free demo UPSC classes Hyderabad',
+    'UPSC preparation',
+    'UPSC CSE coaching',
+    'judgment not just knowledge',
+    'cognitive training UPSC',
+    'trap architecture decision audit',
+    'Prelims test series',
+    'GS foundation interactive learning',
+    'ASU administrative simulation',
+    'Anthropology optional notes',
+    'daily news analysis UPSC',
   ],
   icons: {
     icon: [
-      { url: '/brand/favicon.ico?v=3', sizes: '48x48', type: 'image/x-icon' },
-      { url: '/brand/favicon-32.png?v=3', sizes: '32x32', type: 'image/png' },
-      { url: '/brand/favicon-16.png?v=3', sizes: '16x16', type: 'image/png' },
-      { url: '/brand/icon-192.png?v=3', sizes: '192x192', type: 'image/png' },
+      { url: '/brand/favicon.ico?v=1', sizes: '48x48', type: 'image/x-icon' },
+      { url: '/brand/favicon-32.png?v=1', sizes: '32x32', type: 'image/png' },
+      { url: '/brand/favicon-16.png?v=1', sizes: '16x16', type: 'image/png' },
+      { url: '/brand/icon-192.png?v=1', sizes: '192x192', type: 'image/png' },
     ],
-    apple: '/brand/apple-touch-icon.png?v=3',
+    apple: '/brand/apple-touch-icon.png?v=1',
   },
   openGraph: {
-    title: 'Hyderabad IAS Academy',
+    title: 'VEDA VEDYA | Knowledge Worth Knowing',
     description:
-      'Institute for Civil Aspirants — IAS | IPS | IFS. Since 2022 · Surviba Towers, S.R. Nagar, Hyderabad.',
-    images: ['/brand/logo.png'],
+      'UPSC preparation built on administrative thinking — not memorisation. Train judgment that converts knowledge into marks. It is Judgment, Not Just Knowledge.',
+    images: [{ url: '/brand/og.png', width: 1200, height: 630, alt: 'VEDA VEDYA — Knowledge Worth Knowing' }],
     type: 'website',
+    siteName: 'VEDA VEDYA',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'VEDA VEDYA | Knowledge Worth Knowing',
+    description: 'UPSC preparation built on administrative thinking — not memorisation.',
+    images: ['/brand/og.png'],
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: '#381818',
+  themeColor: '#0d1b2a',
   width: 'device-width',
   initialScale: 1,
 };
@@ -75,7 +85,7 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body
-        className={`${display.variable} ${sans.variable} ${mono.variable} min-h-screen bg-background font-sans text-foreground`}
+        className={`${display.variable} ${sans.variable} ${mono.variable} min-h-screen bg-background font-sans text-foreground antialiased`}
       >
         <Providers>{children}</Providers>
       </body>

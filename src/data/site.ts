@@ -1,266 +1,170 @@
-import {
-  BookOpenCheck,
-  Compass,
-  Landmark,
-  ShieldCheck,
-} from 'lucide-react';
-import type { LucideIcon } from 'lucide-react';
-
-/* ---------------- Brand identity (client-supplied corporate details) ---------------- */
+/* ---------------- Brand identity (as published on vedavedya.com) ---------------- */
 
 export const BRAND = {
-  shortName: 'HIAS',
-  name: 'Hyderabad IAS Academy',
-  legalName: 'Hyderabad IAS Academy',
-  established: 2022,
-  establishedNote: '2022',
-  crestMotto: 'Institute for Civil Aspirants',
-  tagline: 'Your Pathway to Civil Services Success — UPSC · TGPSC · APPSC',
+  shortName: 'VV',
+  name: 'VEDA VEDYA',
+  displayName: 'Veda Vedya',
+  motto: 'Knowledge Worth Knowing',
+  tagline: 'It is Judgment, Not Just Knowledge',
   mission:
-    'Preparing UPSC CSE, TGPSC and APPSC aspirants from S.R. Nagar, Hyderabad since 2022 — expert faculty, comprehensive courses and proven success strategies.',
-  city: 'Hyderabad',
-  state: 'Telangana',
-  /** Primary admission helpline: call & WhatsApp. */
-  phone: '+91 79813 09298',
-  phoneAlt: '+91 62816 89130',
-  email: 'support@hiasacademy.com',
-  whatsapp: 'https://wa.me/917981309298',
-  whatsappNumber: '917981309298',
-  hours: '9:00 AM – 7:00 PM, Monday to Saturday',
-  rating: { score: '5.0', outOf: '5', count: '200+' },
-  /** Main campus details (footer + contact default). */
-  addressLine1: '1st Floor, Surviba Towers, 247/3RT, Near Umesh Chandra Statue,',
-  addressLine2: 'Bapu Nagar, Sanjeeva Reddy Nagar (S.R. Nagar),',
-  addressLine3: 'Hyderabad, Telangana 500038',
-  landmark:
-    'Surviba Towers at the Umesh Chandra Statue junction, Bapu Nagar, S.R. Nagar — about 60 metres from S.R. Nagar metro station, Hyderabad.',
+    'UPSC preparation built on administrative thinking — not memorisation. Train judgment that converts knowledge into marks.',
+  heroKicker: 'Thinking Ecosystem for UPSC CSE',
+  heroLine:
+    'Information is everywhere. Governance thinking is rare. Veda Vedya trains the mind UPSC is searching for.',
+  vivekanandaQuote: 'Education is the manifestation of perfection already in man.',
+  vivekanandaBy: 'Swami Vivekananda',
+  established: 2026,
+  /** Public contact points (as published on the Contact page). */
+  email: 'contact@vedavedya.com',
+  supportEmail: 'support@vedavedya.com',
+  phone: '+91 90307 97908',
+  whatsappNumber: '919030797908',
+  whatsappUrl: 'https://wa.me/919030797908?text=I%20want%20to%20contact%20Veda%20Vedya%20team',
+  hours: '10:00 AM – 6:00 PM, Monday to Saturday (IST)',
+  website: 'www.vedavedya.com',
+  liveSite: 'https://vedavedya.com',
   social: {
-    instagram: 'https://www.instagram.com/hyderabadias',
-    instagramLabel: 'Hyderabad IAS Academy on Instagram',
-    facebook: 'https://www.facebook.com/p/Hyderabad-IAS-Academy-61578213877649',
-    facebookLabel: 'Hyderabad IAS Academy on Facebook',
+    telegram: 'https://t.me/Veda_vedya',
+    telegramLabel: 'Veda Vedya on Telegram',
+    youtube: 'https://www.youtube.com/@VedaVedya-ias',
+    youtubeLabel: 'Veda Vedya on YouTube',
+    instagram: 'https://www.instagram.com/veda_vedhya',
+    instagramLabel: 'Veda Vedya on Instagram',
   },
-  app: {
-    name: 'Hyderabad IAS Academy app',
-    storeUrl: 'https://play.google.com/store/search?q=Hyderabad%20IAS%20Academy&c=apps',
-    blurb: 'Live and recorded classes, tests and notes for online and hybrid students.',
+  disclaimer: 'Veda Vedya is not affiliated with UPSC or the Government of India.',
+  /** Colour anchors of the identity (used by charting/badges only; layout uses CSS tokens). */
+  palette: {
+    cream: '#FBF7F0',
+    navy: '#0D1B2A',
+    navyDeep: '#0E2233',
+    gold: '#C9A227',
+    teal: '#0E3B33',
+    brown: '#4A3520',
   },
-  /** Campus as supplied by the academy (single campus for now). */
-  campuses: [
-    {
-      id: 'sr-nagar',
-      name: 'S.R. Nagar Campus',
-      role: 'Campus & admissions',
-      addressLine1: '1st Floor, Surviba Towers, 247/3RT, Near Umesh Chandra Statue,',
-      addressLine2: 'Bapu Nagar, Sanjeeva Reddy Nagar (S.R. Nagar),',
-      addressLine3: 'Hyderabad, Telangana 500038',
-      phone: '+91 79813 09298',
-      phoneNote: 'Call & WhatsApp (admissions)',
-      mapQuery: 'Hyderabad IAS Academy, Surviba Towers, SR Nagar, Hyderabad, Telangana 500038',
-    },
-  ] as Array<{
-    id: string;
-    name: string;
-    role: string;
-    addressLine1: string;
-    addressLine2: string;
-    addressLine3: string;
-    phone: string;
-    phoneNote: string;
-    mapQuery: string;
-  }>,
 } as const;
 
-/* ---------------- Learn pillars (the Hyderabad IAS teaching order) ---------------- */
+/* ---------------- Founder (as published on the About page) ---------------- */
 
-export const LEARN_PILLARS: Array<{ title: string; line: string; icon: LucideIcon }> = [
-  {
-    title: 'UPSC CSE, end to end',
-    line:
-      'Prelims and Mains taught as one integrated syllabus, then carried into the interview — GS, CSAT and answer writing on a single timetable instead of two competing ones.',
-    icon: Compass,
-  },
-  {
-    title: 'State services, Telugu-friendly',
-    line:
-      'Dedicated TGPSC Group 1 and APPSC batches run alongside civil services, taught in English and Telugu so the language never decides who keeps up.',
-    icon: Landmark,
-  },
-  {
-    title: 'Tested like the real exam',
-    line:
-      'A full test series with evaluated answer writing, mock interviews on real panels, and 1,500+ recorded sessions to revise or recover a missed class.',
-    icon: BookOpenCheck,
-  },
-  {
-    title: 'Start with a free week',
-    line:
-      'Attend demo classes for a week — online or offline — without paying a rupee, and see the teaching before you commit to a batch.',
-    icon: ShieldCheck,
-  },
-];
-
-/* ---------------- Why choose us (client-supplied value props) ---------------- */
-
-export const WHY_CHOOSE: string[] = [
-  'Teaching led by Rohith Sir, whose UPSC classroom experience spans more than a decade',
-  'One week of free demo classes — attend online or offline without paying a rupee',
-  'Integrated Prelims + Mains strategy, so the two stages are one syllabus, not two',
-  'Dedicated TGPSC and APPSC state-services batches alongside UPSC CSE',
-  'Bilingual classroom — instruction and material in English and Telugu',
-  'Small interactive batches capped near 35–40 students so doubts actually get answered',
-  'Complete test series with evaluated answer writing and mock interview panels',
-  '1,500+ recorded video sessions for revision and missed-class coverage',
-  'Hostel assistance for residential aspirants, and S.R. Nagar metro barely a minute away',
-  'Rated 5.0 by more than 200 students on Justdial',
-];
-
-/* ---------------- Audiences (client-supplied segments + exams) ---------------- */
-
-export const AUDIENCES: string[] = [
-  'UPSC CSE aspirants — IAS | IPS | IFS',
-  'TGPSC Group 1 aspirants',
-  'APPSC Group 1 & 2 aspirants',
-  'Other State PSC candidates',
-  'Working aspirants on hybrid slots',
-  'College students on weekend tracks',
-  'Residential aspirants seeking hostel support',
-  'Repeaters focused on test series',
-];
-
-/* ---------------- Voices from the classroom (enrolled aspirants) ---------------- */
-
-export interface Testimonial {
-  name: string;
-  service: string;
-  initials: string;
-  quote: string;
-}
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    name: 'A. Reddy',
-    service: 'UPSC CSE · Classroom batch',
-    initials: 'AR',
-    quote:
-      'The free demo week convinced me before I paid anything. Rohith Sir teaches Prelims and Mains as one connected strategy — the answer-writing drills did the rest.',
-  },
-  {
-    name: 'S. Sharma',
-    service: 'TGPSC Group 1 · Regular batch',
-    initials: 'SS',
-    quote:
-      'The TGPSC batch is state-specific, not a recycled UPSC notes file. Telugu-medium explanations made Paper-II far less intimidating than self-study ever was.',
-  },
-  {
-    name: 'K. Vaishnavi',
-    service: 'UPSC CSE · Hybrid batch',
-    initials: 'KV',
-    quote:
-      'I attend offline when I can and use the app when I cannot. The recorded sessions mean a missed class is never a missed topic — revision actually stays on schedule.',
-  },
-  {
-    name: 'M. Anand',
-    service: 'Mock Interview · Interview panel',
-    initials: 'MA',
-    quote:
-      'The mock interview panels pushed me well past the rehearsed-answer stage. Feedback on my DAF alone reshaped how I prepared for the real board.',
-  },
-  {
-    name: 'P. Naik',
-    service: 'APPSC · Weekend batch',
-    initials: 'PN',
-    quote:
-      'Batches capped near forty is not a slogan here — the faculty know my name and my weak papers. The S.R. Nagar metro walk makes evening classes effortless.',
-  },
-  {
-    name: 'R. Yadav',
-    service: 'Residential aspirant · Hostel track',
-    initials: 'RY',
-    quote:
-      'With hostel assistance sorted in the first week, my day is only study and tests. The test-series evaluation cycle keeps my mains answer writing honest.',
-  },
-];
-
-/* ---------------- FAQs (programmes and facilities as supplied by the academy) ---------------- */
-
-export const FAQS: Array<{ q: string; a: string }> = [
-  {
-    q: 'Which courses does Hyderabad IAS Academy offer?',
-    a: 'UPSC CSE (Prelims + Mains, carried into interview guidance), TGPSC Group 1, APPSC Group 1 & 2, and batches for other State PSC examinations — with a full test series, evaluated answer writing and mock interview panels.',
-  },
-  {
-    q: 'Where is the campus located?',
-    a: 'The S.R. Nagar Campus runs from the 1st Floor of Surviba Towers, 247/3RT, near Umesh Chandra Statue, Bapu Nagar, Sanjeeva Reddy Nagar (S.R. Nagar), Hyderabad, Telangana 500038 — about 60 metres from S.R. Nagar metro station.',
-  },
-  {
-    q: 'What are the academy timings?',
-    a: 'The academy operates 9:00 AM to 7:00 PM, Monday to Saturday. Batch-wise timetables are shared at the time of admission, with slots that suit college students and working aspirants.',
-  },
-  {
-    q: 'Is there a free demo?',
-    a: 'Yes. One week of free demo classes, attended online or offline without paying anything. Sit through real teaching — not an orientation — before you decide on a batch.',
-  },
-  {
-    q: 'What are the fees?',
-    a: 'As listed for the regular 6-month programmes: UPSC CSE (Prelims + Mains) at ₹60,000 and TGPSC Group 1 at ₹25,000. The academy positions itself among the most affordable quality options in Hyderabad — the admissions desk confirms the current schedule for every programme.',
-  },
-  {
-    q: 'Is there an app for online learning?',
-    a: 'Yes. The Hyderabad IAS Academy app on Google Play carries live and recorded classes, digital tests and notes, so online and hybrid students revise from the same material bank as the classroom.',
-  },
-  {
-    q: 'How does testing and mentoring work?',
-    a: 'A complete test series with evaluated answer writing runs through every programme, ending in mock interviews on real panels. Feedback feeds directly into mentoring, and 1,500+ recorded sessions cover revision and missed classes.',
-  },
-  {
-    q: 'Who teaches here?',
-    a: 'Classes are led by Rohith Sir, whose UPSC classroom experience spans more than ten years, supported by an expert faculty team across GS, CSAT and state-services subjects.',
-  },
-  {
-    q: 'Is hostel or residential support available?',
-    a: 'Yes — hostel assistance is arranged for residential aspirants, so outstation students can settle in and build their day around study and tests alone.',
-  },
-  {
-    q: 'How do I enrol?',
-    a: 'Call or WhatsApp +91 79813 09298, or walk into the S.R. Nagar Campus (Surviba Towers) between 9 AM and 7 PM, Monday to Saturday. Start with the free demo week; the admissions desk maps your batch plan the same day.',
-  },
-];
-
-/* ---------------- Leadership / mentorship ---------------- */
-
-/**
- * Leadership framework as published by the academy: classes led by
- * Rohith Sir (10+ years of UPSC classroom experience) with an expert
- * faculty team, mock interview panels and app-backed preparation.
- */
-export const LEADERSHIP = {
-  heading: 'Key leadership & mentors',
-  title: 'Led by Rohith Sir, backed by an expert faculty team',
-  role: 'Key leadership & mentors',
-  academy: 'Hyderabad IAS Academy',
-  monogram: 'HI',
-  signatureLine: 'Institute for Civil Aspirants — IAS | IPS | IFS',
-  /** Mentorship features, each traced to the academy's programme sheet. */
-  method: [
-    'Rohith Sir leads the UPSC CSE programme with 10+ years of classroom experience',
-    'An expert faculty team handles GS, CSAT and state-services subjects',
-    'Bilingual teaching — English and Telugu — across batches',
-    'Small interactive batches capped near 35–40 students',
-    'Mock interviews conducted on real panels with DAF-based feedback',
-    '1,500+ recorded video sessions for revision and missed-class coverage',
-  ],
-  tribute: 'Institute for Civil Aspirants — IAS | IPS | IFS.',
-  tributeBy: 'The Hyderabad IAS Academy motto',
-  sourceNote:
-    'Leadership, programmes and facilities as published by Hyderabad IAS Academy, S.R. Nagar, Hyderabad. Batch allotments and the current fee schedule are shared at the admissions desk.',
+export const FOUNDER = {
+  name: 'Dr. P Sandeep Kumar',
+  role: 'Founder, Veda Vedya | Cognitive Development Trainer',
+  credentials: 'MBBS | 16+ Years Clinical Experience | UPSC Interview Cleared',
+  initials: 'SK',
+  why: `Every day in clinical medicine, decisions must be made with incomplete information, time pressure, and real consequences. There is no option to wait for certainty. You read the available signals, eliminate what does not fit, and commit to the most defensible judgment.`,
+  bridge:
+    'That is exactly what UPSC demands. Dr. Sandeep Kumar has spent 16+ years practicing that discipline in medicine — and reached the UPSC interview stage by applying it to civil services preparation. Veda Vedya was built from that intersection: the cognitive training that clinical medicine demands, translated into a preparation system that trains how you think, not only what you read.',
+  approach:
+    'As a Cognitive Development Trainer, his approach does not start with the syllabus. It starts with the question: what kind of mind does this examination actually reward? Veda Vedya is the answer he built.',
 } as const;
 
-export const ABOUT_FEATURES: string[] = [
-  'Classrooms about 60 metres from S.R. Nagar metro station',
-  'Hybrid learning on the Hyderabad IAS Academy app — live and recorded classes',
-  'Full test series with evaluated answer writing',
-  'Mock interview panels with DAF-based feedback',
-  '1,500+ recorded video sessions for revision',
-  'Hostel assistance for residential aspirants',
+/* ---------------- Problem voices (homepage) ---------------- */
+
+export const PROBLEM_QUOTES: Array<{ quote: string; line: string }> = [
+  {
+    quote: 'You keep collecting, never converting.',
+    line: 'More books, more videos, more notes. No system to turn any of it into marks.',
+  },
+  {
+    quote: 'Every option looks right.',
+    line: "You couldn't spot the hidden trap because you weren't trained to see it.",
+  },
+  {
+    quote: 'I guessed, and I felt sure.',
+    line: 'UPSC rewards reasoning in unfamiliar, high-stakes situations, not common sense.',
+  },
+];
+
+export const KNOW_HOW = {
+  kicker: 'Know How',
+  title: 'Your issue was not about knowing, but applying.',
+  body: 'UPSC increasingly tests your ability to connect ideas and reason under pressure rather than just recalling facts, leaving most traditional coaching unprepared to train you for what actually determines your rank.',
+} as const;
+
+export const TRIANGLE = {
+  title: 'Knowledge and Rank still collapse under uncertainty.',
+  knowledge: { label: 'Knowledge', note: 'What you know' },
+  rank: { label: 'Rank', note: 'What you chase' },
+  uncertainty: {
+    label: 'Uncertainty',
+    note: 'Unfamiliar questions. Pressure. Ambiguous choices.',
+  },
+  close: 'Veda Vedya trains you for that uncertainty.',
+} as const;
+
+/* ---------------- Real learning system (homepage grid) ---------------- */
+
+export const LEARNING_SYSTEM: Array<{ n: string; title: string; line: string }> = [
+  {
+    n: '01',
+    title: 'Structured courses',
+    line: 'Modules, lessons, and assessments organised for serious preparation.',
+  },
+  {
+    n: '02',
+    title: 'Secure learner access',
+    line: 'Enrolled students access content through authenticated accounts.',
+  },
+  {
+    n: '03',
+    title: 'Notes & PDF reader',
+    line: 'Study materials delivered securely within the platform.',
+  },
+  {
+    n: '04',
+    title: 'ASU simulations',
+    line: 'Administrative scenarios that train judgment beyond passive video watching.',
+  },
+  {
+    n: '05',
+    title: 'Progress dashboard',
+    line: 'Track enrolled courses and return to learning from one place.',
+  },
+  {
+    n: '06',
+    title: 'Free preview lessons',
+    line: 'Explore course structure before paying for enrollment.',
+  },
+];
+
+/* ---------------- About mission ---------------- */
+
+export const ABOUT_MISSION = {
+  kicker: 'About',
+  title: 'The cognitive architecture behind UPSC preparation',
+  line: 'Most preparation platforms give you content. We give you the cognitive architecture to use that content under pressure, in uncertainty, when four options all look correct.',
+} as const;
+
+/* ---------------- How we work (About page) ---------------- */
+
+export const HOW_WE_WORK = {
+  intro:
+    'Veda Vedya organizes preparation into clear, sequenced learning pathways. Every course, module, and learning unit is structured with a purpose — not to cover the syllabus, but to build the judgment the exam actually demands.',
+  body: 'Students access enrolled courses from their dashboard, move through guided learning sequences, track their progress, and know exactly where they are and what to study next. Content is published and managed by the institute. The learning experience is professional, distraction-free, and built for serious aspirants.',
+  focus:
+    'Our focus is simple: structured content, accountable progress, and a preparation experience that respects both your time and your intelligence.',
+} as const;
+
+/* ---------------- Learning approach (4 steps) ---------------- */
+
+export const LEARNING_APPROACH: Array<{ n: string; title: string; line: string }> = [
+  {
+    n: '01',
+    title: 'Browse published courses',
+    line: 'View programs published by the institute. Each course lists its modules and lessons as they are made available.',
+  },
+  {
+    n: '02',
+    title: 'Work through modules',
+    line: 'Open a course and follow its modules in order. Lesson content is delivered through the platform as your mentors publish it.',
+  },
+  {
+    n: '03',
+    title: 'Access lessons',
+    line: 'Free lessons are open for preview. Enrolled students unlock paid lessons within their registered courses.',
+  },
+  {
+    n: '04',
+    title: 'Use your dashboard',
+    line: 'Signed-in students see enrolled courses in the dashboard and can return to learning from there.',
+  },
 ];

@@ -4,80 +4,87 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Hyderabad IAS Academy tokens: logo espresso-brown ink on warm paper,
-     logo red accent. See design.md */
-  --background: #faf8f4;
-  --foreground: #221410;
+  /* VEDA VEDYA tokens — the published identity: warm cream paper, deep navy
+     ink, brass-gold accents. Gradient cards: teal (DNA), navy (thought),
+     brown (dhātu). */
+  --background: #fbf7f0;
+  --foreground: #0e2233;
   --card: #ffffff;
-  --card-foreground: #221410;
+  --card-foreground: #0e2233;
   --popover: #ffffff;
-  --popover-foreground: #221410;
-  --primary: #381818;
-  --primary-foreground: #fbf1ef;
-  --secondary: #e81828;
-  --secondary-foreground: #fdf3f3;
-  --muted: #f0e9df;
-  --muted-foreground: #6d5f58;
-  --accent: #f7ece8;
-  --accent-foreground: #221410;
-  --destructive: #b3382c;
-  --destructive-foreground: #fdf6f4;
-  --border: #e6ded0;
-  --input: #d9d0bf;
-  --ring: #381818;
-  --gold: #c13a2a;
-  --gold-ink: #9e2b20;
-  --radius: 0.75rem;
-  --chart-1: #381818;
-  --chart-2: #e81828;
-  --chart-3: #c13a2a;
-  --chart-4: #b08a2e;
-  --chart-5: #a8443a;
-  --sidebar: #f2ecdf;
-  --sidebar-foreground: #221410;
-  --sidebar-primary: #381818;
-  --sidebar-primary-foreground: #fbf1ef;
-  --sidebar-accent: #f7ece8;
-  --sidebar-accent-foreground: #221410;
-  --sidebar-border: #e6ded0;
-  --sidebar-ring: #381818;
+  --popover-foreground: #0e2233;
+  --primary: #0d1b2a;
+  --primary-foreground: #f5efdf;
+  --secondary: #c9a227;
+  --secondary-foreground: #16233b;
+  --muted: #f1ead9;
+  --muted-foreground: #5a6472;
+  --accent: #f3ecdb;
+  --accent-foreground: #0e2233;
+  --destructive: #a8443a;
+  --destructive-foreground: #fdf6f0;
+  --border: #e6dcc3;
+  --input: #d9cdb0;
+  --ring: #c9a227;
+  --gold: #c9a227;
+  --gold-ink: #8a6d14;
+  --navy-deep: #0e2233;
+  --teal-deep: #0e3b33;
+  --brown-deep: #4a3520;
+  --radius: 0.9rem;
+  --chart-1: #0d1b2a;
+  --chart-2: #c9a227;
+  --chart-3: #0e3b33;
+  --chart-4: #4a3520;
+  --chart-5: #8a6d14;
+  --sidebar: #f3ecdb;
+  --sidebar-foreground: #0e2233;
+  --sidebar-primary: #0d1b2a;
+  --sidebar-primary-foreground: #f5efdf;
+  --sidebar-accent: #f7f1e2;
+  --sidebar-accent-foreground: #0e2233;
+  --sidebar-border: #e6dcc3;
+  --sidebar-ring: #c9a227;
 }
 
 .dark {
-  --background: #171009;
-  --foreground: #f3e7e0;
-  --card: #221813;
-  --card-foreground: #f3e7e0;
-  --popover: #221813;
-  --popover-foreground: #f3e7e0;
-  --primary: #efb3ab;
-  --primary-foreground: #22100c;
-  --secondary: #ef7d74;
-  --secondary-foreground: #2a0d0d;
-  --muted: #2a1e17;
-  --muted-foreground: #bca69c;
-  --accent: #33241c;
-  --accent-foreground: #f3e7e0;
-  --destructive: #e06c5f;
-  --destructive-foreground: #1a0f0d;
-  --border: #3d2c22;
-  --input: #3d2c22;
-  --ring: #efb3ab;
-  --gold: #eda598;
-  --gold-ink: #f2b3a6;
-  --chart-1: #efb3ab;
-  --chart-2: #ef7d74;
-  --chart-3: #eda598;
-  --chart-4: #d8b45e;
-  --chart-5: #d98a7f;
-  --sidebar: #1d140e;
-  --sidebar-foreground: #f3e7e0;
-  --sidebar-primary: #efb3ab;
-  --sidebar-primary-foreground: #22100c;
-  --sidebar-accent: #33241c;
-  --sidebar-accent-foreground: #f3e7e0;
-  --sidebar-border: #3d2c22;
-  --sidebar-ring: #efb3ab;
+  --background: #0b1420;
+  --foreground: #ede4cf;
+  --card: #122030;
+  --card-foreground: #ede4cf;
+  --popover: #122030;
+  --popover-foreground: #ede4cf;
+  --primary: #d9b64a;
+  --primary-foreground: #0b1420;
+  --secondary: #d9b64a;
+  --secondary-foreground: #0b1420;
+  --muted: #17293c;
+  --muted-foreground: #9aa7b5;
+  --accent: #1b2d42;
+  --accent-foreground: #ede4cf;
+  --destructive: #c96a5a;
+  --destructive-foreground: #120a08;
+  --border: #24374d;
+  --input: #24374d;
+  --ring: #d9b64a;
+  --gold: #d9b64a;
+  --gold-ink: #e7c766;
+  --navy-deep: #12233a;
+  --teal-deep: #10302a;
+  --brown-deep: #3a2a18;
+  --chart-1: #d9b64a;
+  --chart-2: #7fb3a0;
+  --chart-3: #b7cf9a;
+  --chart-4: #d9a24a;
+  --chart-5: #8fa3bd;
+  --sidebar: #101d2c;
+  --sidebar-foreground: #ede4cf;
+  --sidebar-primary: #d9b64a;
+  --sidebar-primary-foreground: #0b1420;
+  --sidebar-accent: #1b2d42;
+  --sidebar-accent-foreground: #ede4cf;
+  --sidebar-border: #24374d;
+  --sidebar-ring: #d9b64a;
 }
 
 @theme inline {
@@ -102,6 +109,9 @@
   --color-ring: var(--ring);
   --color-gold: var(--gold);
   --color-gold-ink: var(--gold-ink);
+  --color-navy-deep: var(--navy-deep);
+  --color-teal-deep: var(--teal-deep);
+  --color-brown-deep: var(--brown-deep);
   --color-chart-1: var(--chart-1);
   --color-chart-2: var(--chart-2);
   --color-chart-3: var(--chart-3);
@@ -112,7 +122,7 @@
   --radius-lg: var(--radius);
   --radius-xl: calc(var(--radius) + 4px);
   --font-sans: var(--font-sans-body), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-display), Georgia, serif;
   --font-mono: var(--font-data), ui-monospace, monospace;
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
@@ -130,20 +140,22 @@
   }
   html {
     scroll-behavior: smooth;
+    /* Keep scrolled targets clear of the sticky header (64px) */
+    scroll-padding-top: 84px;
   }
   body {
     @apply bg-background text-foreground font-sans antialiased;
     font-feature-settings: "liga" 1, "kern" 1;
   }
   h1, h2, h3, h4 {
-    font-family: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+    font-family: var(--font-display), Georgia, serif;
     text-wrap: balance;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.01em;
   }
   ::selection {
-    background: color-mix(in srgb, var(--gold) 35%, transparent);
+    background: color-mix(in srgb, var(--gold) 40%, transparent);
   }
-  /* Motion: one curve, under 300ms, transform+opacity only */
+  /* Motion: one curve, transform+opacity only */
   :root {
     --ease-out-soft: cubic-bezier(0.23, 1, 0.32, 1);
   }
@@ -166,7 +178,7 @@
 }
 
 @layer utilities {
-  /* Custom scrollbar for long lists (design.md: reading-first) */
+  /* Custom scrollbar for long lists */
   .scroll-slim {
     scrollbar-width: thin;
     scrollbar-color: color-mix(in srgb, var(--muted-foreground) 40%, transparent) transparent;
@@ -196,13 +208,47 @@
       transform: translateY(0);
     }
   }
-  /* Masked price token, mono and deliberate */
-  .price-mask {
-    font-family: var(--font-data), ui-monospace, monospace;
-    letter-spacing: 0.18em;
-    font-weight: 500;
+  /* Eyebrow label — letter-spaced small caps, the editorial signature */
+  .eyebrow {
+    font-family: var(--font-sans-body), ui-sans-serif, system-ui, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 0.22em;
+    font-size: 11px;
+    font-weight: 600;
   }
-  /* Hairline double rule used as brand motif (echoes the logo disc) */
+  /* Gold hairline rule beneath headings */
+  .gold-rule {
+    width: 56px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--gold), color-mix(in srgb, var(--gold) 30%, transparent));
+    border-radius: 2px;
+  }
+  /* Gradient feature cards (DNA teal / thought navy / dhātu brown) */
+  .card-teal {
+    background: linear-gradient(135deg, var(--teal-deep) 0%, color-mix(in srgb, var(--teal-deep) 55%, #1b5c50) 100%);
+    color: #eef6f1;
+  }
+  .card-navy {
+    background: linear-gradient(135deg, var(--navy-deep) 0%, color-mix(in srgb, var(--navy-deep) 45%, #1e3d52) 100%);
+    color: #eaf1f7;
+  }
+  .card-brown {
+    background: linear-gradient(135deg, var(--brown-deep) 0%, color-mix(in srgb, var(--brown-deep) 55%, #6b4e2e) 100%);
+    color: #f6efe3;
+  }
+  /* Glyph emblem — translucent circular badge on gradient cards */
+  .glyph-emblem {
+    border: 1px solid color-mix(in srgb, #ffffff 32%, transparent);
+    background: color-mix(in srgb, #ffffff 10%, transparent);
+    backdrop-filter: blur(2px);
+  }
+  /* Date badge — small gold pill */
+  .date-pill {
+    background: color-mix(in srgb, var(--gold) 85%, transparent);
+    color: #16233b;
+    font-weight: 600;
+  }
+  /* Hairline double rule used as brand motif */
   .rule-ring {
     border-top: 1px solid color-mix(in srgb, var(--gold) 55%, transparent);
     position: relative;
@@ -215,17 +261,6 @@
     right: 0;
     border-top: 1px solid color-mix(in srgb, var(--gold) 25%, transparent);
   }
-}
-
-/* Globe container: kill double-scroll, size honestly */
-.globe-host {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  touch-action: none;
-}
-.globe-host canvas {
-  display: block;
 }
 
 /* Fail-safe against stale-cache / broken-hydration outages: while the reveal

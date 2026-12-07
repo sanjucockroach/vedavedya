@@ -2,26 +2,54 @@
 
 import { create } from 'zustand';
 
-export type ViewId = 'home' | 'news' | 'atlas' | 'path' | 'resources' | 'about' | 'contact';
+export type ViewId =
+  | 'home'
+  | 'courses'
+  | 'why'
+  | 'syllabus'
+  | 'dna'
+  | 'thought'
+  | 'dhatu'
+  | 'demo'
+  | 'about'
+  | 'contact'
+  | 'help'
+  | 'privacy'
+  | 'terms';
 
+/** Primary desktop nav (matches vedavedya.com). */
 export const VIEWS: Array<{ id: ViewId; label: string }> = [
   { id: 'home', label: 'Home' },
-  { id: 'news', label: 'Current Affairs' },
-  { id: 'atlas', label: 'Geo Atlas' },
-  { id: 'path', label: 'Courses' },
-  { id: 'resources', label: 'Resources' },
-  { id: 'about', label: 'About' },
-  { id: 'contact', label: 'Contact' },
+  { id: 'courses', label: 'Courses' },
+  { id: 'why', label: 'Why Veda Vedya' },
+  { id: 'syllabus', label: 'Syllabus' },
+];
+
+/** Everything reachable, used by footer + mobile menu. */
+export const ALL_VIEWS: Array<{ id: ViewId; label: string; column: 'explore' | 'institute' }> = [
+  { id: 'home', label: 'Home', column: 'explore' },
+  { id: 'courses', label: 'Courses', column: 'explore' },
+  { id: 'why', label: 'Why Veda Vedya', column: 'explore' },
+  { id: 'syllabus', label: 'Syllabus', column: 'explore' },
+  { id: 'dna', label: 'Daily News Analysis', column: 'explore' },
+  { id: 'thought', label: 'Thought of the Day', column: 'explore' },
+  { id: 'dhatu', label: 'Dhatu of the Week', column: 'explore' },
+  { id: 'demo', label: 'Demo Tour', column: 'explore' },
+  { id: 'about', label: 'About', column: 'institute' },
+  { id: 'contact', label: 'Contact', column: 'institute' },
+  { id: 'help', label: 'Help & FAQ', column: 'institute' },
+  { id: 'privacy', label: 'Privacy Policy', column: 'institute' },
+  { id: 'terms', label: 'Terms of Use', column: 'institute' },
 ];
 
 function parseHash(): ViewId {
   if (typeof window === 'undefined') return 'home';
   const raw = window.location.hash.replace(/^#\/?/, '');
-  const found = VIEWS.find((v) => v.id === raw);
+  const found = ALL_VIEWS.find((v) => v.id === raw);
   return found ? found.id : 'home';
 }
 
-interface CartState {
+interface EnrolmentState {
   items: string[];
   open: boolean;
 }
@@ -29,10 +57,10 @@ interface CartState {
 interface AppStore {
   view: ViewId;
   setView: (v: ViewId) => void;
-  cart: CartState;
-  addToCart: (id: string) => void;
-  removeFromCart: (id: string) => void;
-  setCartOpen: (open: boolean) => void;
+  enrolment: EnrolmentState;
+  addToEnrolment: (id: string) => void;
+  removeFromEnrolment: (id: string) => void;
+  setEnrolmentOpen: (open: boolean) => void;
 }
 
 export const useApp = create<AppStore>((set, get) => ({
@@ -44,20 +72,20 @@ export const useApp = create<AppStore>((set, get) => ({
     }
     set({ view: v });
   },
-  cart: { items: [], open: false },
-  addToCart: (id) => {
-    const { cart } = get();
-    if (!cart.items.includes(id)) {
-      set({ cart: { ...cart, items: [...cart.items, id] } });
+  enrolment: { items: [], open: false },
+  addToEnrolment: (id) => {
+    const { enrolment } = get();
+    if (!enrolment.items.includes(id)) {
+      set({ enrolment: { ...enrolment, items: [...enrolment.items, id] } });
     }
   },
-  removeFromCart: (id) => {
-    const { cart } = get();
-    set({ cart: { ...cart, items: cart.items.filter((x) => x !== id) } });
+  removeFromEnrolment: (id) => {
+    const { enrolment } = get();
+    set({ enrolment: { ...enrolment, items: enrolment.items.filter((x) => x !== id) } });
   },
-  setCartOpen: (open) => {
-    const { cart } = get();
-    set({ cart: { ...cart, open } });
+  setEnrolmentOpen: (open) => {
+    const { enrolment } = get();
+    set({ enrolment: { ...enrolment, open } });
   },
 }));
 

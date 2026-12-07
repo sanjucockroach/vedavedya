@@ -3,10 +3,13 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import Image from 'next/image';
 import { animate, utils } from 'animejs';
-import { MessageCircle, Send, X } from 'lucide-react';
+import { MessageCircle, Send, X, ArrowRight } from 'lucide-react';
+import type { LucideIcon } from 'lucide-react';
 
 import { BRAND } from '@/data/site';
-import { CHAT_STARTERS, matchIntent } from '@/data/chatbot';
+import { CHAT_STARTERS, matchIntent, WELCOME, FALLBACK_TEXT } from '@/data/chatbot';
+import type { ViewId } from '@/lib/store';
+import { useApp } from '@/lib/store';
 import { prefersReducedMotion } from '@/components/custom/reveal';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -16,15 +19,21 @@ interface ChatMessage {
   role: 'bot' | 'user';
   text: string;
   ctaHref?: string;
+  navigate?: { view: ViewId; label: string };
 }
 
-const WELCOME = `Namaste! I am the ${BRAND.name} assistant. I can brief you on courses, campuses, timings, the academy app, test series and mentoring — all answered right here on your device. For admissions and fee schedules, our desk replies fastest on WhatsApp.`;
-
-const FALLBACK_TEXT = `I answer from the academy's own published information — courses, campuses, timings, the app, test series and mentoring. For anything more specific, our admissions team replies fastest on WhatsApp.`;
+/** Intent action → in-app navigation target. */
+const ACTION_NAV: Record<string, { view: ViewId; label: string; icon: LucideIcon }> = {
+  courses: { view: 'courses', label: 'Open Courses', icon: ArrowRight },
+  demo: { view: 'demo', label: 'Open Demo Tour', icon: ArrowRight },
+  dna: { view: 'dna', label: 'Open Daily News Analysis', icon: ArrowRight },
+  thought: { view: 'thought', label: 'Open Thought of the Day', icon: ArrowRight },
+  dhatu: { view: 'dhatu', label: 'Open Dhatu of the Week', icon: ArrowRight },
+};
 
 /** wa.me deep link with a prefilled message, optionally quoting the user's question. */
 function whatsappHref(lastQuestion: string): string {
-  let text = `Hi ${BRAND.name}! I was chatting with your website assistant and would like to know more.`;
+  let text = `Namaste ${BRAND.name}! I was chatting with the website mentor and would like to know more.`;
   if (lastQuestion) text += ` My question: "${lastQuestion}"`;
   return `https://wa.me/${BRAND.whatsappNumber}?text=${encodeURIComponent(text)}`;
 }
@@ -43,7 +52,7 @@ export function AIChatbot() {
   const panelRef = useRef<HTMLDivElement>(null);
   const fabRef = useRef<HTMLButtonElement>(null);
 
-  /* Floating crest button pops in whenever it (re)mounts. */
+  /* Floating emblem button pops in whenever it (re)mounts. */
   useLayoutEffect(() => {
     if (open || !fabRef.current || prefersReducedMotion()) return;
     animate(fabRef.current, {
@@ -130,6 +139,7 @@ export function AIChatbot() {
       fallbackCountRef.current = intent ? 0 : priorFallbacks + 1;
       const showCta =
         !intent || intent.action === 'whatsapp' || priorFallbacks >= 2;
+      const nav = intent?.action ? ACTION_NAV[intent.action] : undefined;
 
       const botId = ++idRef.current;
       setMessages((prev) => [
@@ -139,6 +149,7 @@ export function AIChatbot() {
           role: 'bot',
           text: intent ? intent.answer : FALLBACK_TEXT,
           ctaHref: showCta ? whatsappHref(text) : undefined,
+          navigate: nav ? { view: nav.view, label: nav.label } : undefined,
         },
       ]);
       setTyping(false);
@@ -152,13 +163,13 @@ export function AIChatbot() {
           type="button"
           onClick={openPanel}
           ref={fabRef}
-          aria-label="Open the Hyderabad IAS assistant"
+          aria-label="Ask your mentor"
           aria-expanded={open}
           className="fixed bottom-5 right-5 z-40 flex h-14 w-14 items-center justify-center overflow-hidden rounded-full bg-primary shadow-lg ring-2 ring-gold/40 transition-transform duration-150 hover:scale-105"
         >
           <Image
             src="/brand/logo-mark.png"
-            alt="Hyderabad IAS Academy assistant"
+            alt="Veda Vedya mentor"
             width={56}
             height={56}
             className="h-14 w-14 rounded-full object-cover"
@@ -171,7 +182,7 @@ export function AIChatbot() {
           ref={panelRef}
           role="dialog"
           aria-modal="false"
-          aria-label="Hyderabad IAS assistant chat"
+          aria-label="Veda Vedya mentor chat"
           className="fixed bottom-[5.5rem] right-5 z-40 flex h-[min(70vh,560px)] w-[min(92vw,380px)] flex-col overflow-hidden rounded-xl border border-border bg-card shadow-2xl"
         >
           {/* Header */}
@@ -185,7 +196,7 @@ export function AIChatbot() {
             />
             <div className="min-w-0 flex-1">
               <p className="font-serif text-[15px] font-semibold leading-tight">
-                Hyderabad IAS Assistant
+                Ask your mentor
               </p>
               <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-primary-foreground/70">
                 Instant answers · runs locally
@@ -194,7 +205,7 @@ export function AIChatbot() {
             <button
               type="button"
               onClick={() => setOpen(false)}
-              aria-label="Close assistant"
+              aria-label="Close mentor chat"
               className="rounded-md p-1.5 transition-colors duration-150 hover:bg-primary-foreground/10"
             >
               <X className="h-4 w-4" aria-hidden="true" />
@@ -217,12 +228,25 @@ export function AIChatbot() {
                 }
               >
                 <p className="whitespace-pre-line">{message.text}</p>
+                {message.navigate && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setOpen(false);
+                      useApp.getState().setView(message.navigate!.view);
+                    }}
+                    className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-md bg-secondary px-3 py-2 text-[12.5px] font-medium text-secondary-foreground transition-opacity duration-150 hover:opacity-90"
+                  >
+                    {message.navigate.label}
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+                  </button>
+                )}
                 {message.ctaHref && (
                   <a
                     href={message.ctaHref}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-md bg-secondary px-3 py-2 text-[12.5px] font-medium text-secondary-foreground transition-opacity duration-150 hover:opacity-90"
+                    className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-md border border-gold/60 bg-transparent px-3 py-2 text-[12.5px] font-medium text-foreground transition-colors duration-150 hover:bg-secondary/10"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     Continue on WhatsApp
@@ -234,7 +258,7 @@ export function AIChatbot() {
             {typing && (
               <div
                 role="status"
-                aria-label="Assistant is typing"
+                aria-label="Mentor is typing"
                 className="max-w-[85%] rounded-lg rounded-tl-sm border border-border bg-muted px-3 py-2"
               >
                 <span className="flex items-center gap-1">
@@ -278,8 +302,8 @@ export function AIChatbot() {
               ref={inputRef}
               value={input}
               onChange={(event) => setInput(event.target.value)}
-              placeholder="Ask about courses, campuses, timings…"
-              aria-label="Message the assistant"
+              placeholder="Ask about courses, the method, dhātu…"
+              aria-label="Message the mentor"
               className="h-9 flex-1 text-[13px]"
             />
             <Button
