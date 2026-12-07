@@ -29,8 +29,4 @@ export const FAQS: Array<{ q: string; a: string }> = [
     q: 'How is Veda Vedya different from a recorded-lectures platform?',
     a: 'Recorded lectures transfer content. Veda Vedya trains conversion — interactive GS units, Cognitive Development Training, Administrative Simulation Units and a test series whose every mistake becomes a teachable event through decision audit.',
   },
-  {
-    q: 'Is Veda Vedya affiliated with UPSC?',
-    a: 'No. Veda Vedya is an independent preparation platform and is not affiliated with UPSC or the Government of India.',
-  },
 ];

@@ -31,7 +31,7 @@ export const BRAND = {
     instagram: 'https://www.instagram.com/veda_vedhya',
     instagramLabel: 'Veda Vedya on Instagram',
   },
-  disclaimer: 'Veda Vedya is not affiliated with UPSC or the Government of India.',
+  disclaimer: 'Veda Vedya is an independent preparation platform. Content is published by the institute.',
   /** Colour anchors of the identity (used by charting/badges only; layout uses CSS tokens). */
   palette: {
     cream: '#FBF7F0',

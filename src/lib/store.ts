@@ -7,6 +7,7 @@ export type ViewId =
   | 'courses'
   | 'why'
   | 'syllabus'
+  | 'atlas'
   | 'dna'
   | 'thought'
   | 'dhatu'
@@ -17,12 +18,13 @@ export type ViewId =
   | 'privacy'
   | 'terms';
 
-/** Primary desktop nav (matches vedavedya.com). */
+/** Primary desktop nav (matches vedavedya.com + 3D Atlas). */
 export const VIEWS: Array<{ id: ViewId; label: string }> = [
   { id: 'home', label: 'Home' },
   { id: 'courses', label: 'Courses' },
   { id: 'why', label: 'Why Veda Vedya' },
   { id: 'syllabus', label: 'Syllabus' },
+  { id: 'atlas', label: '3D Atlas' },
 ];
 
 /** Everything reachable, used by footer + mobile menu. */
@@ -31,6 +33,7 @@ export const ALL_VIEWS: Array<{ id: ViewId; label: string; column: 'explore' | '
   { id: 'courses', label: 'Courses', column: 'explore' },
   { id: 'why', label: 'Why Veda Vedya', column: 'explore' },
   { id: 'syllabus', label: 'Syllabus', column: 'explore' },
+  { id: 'atlas', label: '3D Atlas', column: 'explore' },
   { id: 'dna', label: 'Daily News Analysis', column: 'explore' },
   { id: 'thought', label: 'Thought of the Day', column: 'explore' },
   { id: 'dhatu', label: 'Dhatu of the Week', column: 'explore' },

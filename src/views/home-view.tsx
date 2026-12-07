@@ -1,8 +1,9 @@
 'use client';
 
-import { ArrowRight, Quote, Send } from 'lucide-react';
+import { ArrowRight, Quote, Globe2 } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Reveal } from '@/components/custom/reveal';
+import { HeroCanvas } from '@/components/custom/hero-canvas';
 import { useApp } from '@/lib/store';
 import { BRAND, KNOW_HOW, PROBLEM_QUOTES, TRIANGLE } from '@/data/site';
 import { FRAMED } from '@/data/framework';
@@ -69,6 +70,7 @@ export function HomeView() {
           aria-label="Veda Vedya"
           className="relative overflow-hidden rounded-2xl bg-primary px-5 py-12 text-primary-foreground sm:px-10 sm:py-16"
         >
+          <HeroCanvas />
           <div
             aria-hidden
             className="pointer-events-none absolute inset-0 opacity-[0.14]"
@@ -107,9 +109,10 @@ export function HomeView() {
               size="lg"
               className="h-11 border border-gold/70 bg-transparent text-primary-foreground hover:bg-primary-foreground/10"
               variant="outline"
-              onClick={() => setView('demo')}
+              onClick={() => setView('atlas')}
             >
-              Explore Demo Tour
+              <Globe2 className="mr-1.5 h-4 w-4" aria-hidden />
+              Explore 3D Atlas
               <ArrowRight className="ml-1.5 h-4 w-4" aria-hidden />
             </Button>
           </div>
@@ -388,10 +391,10 @@ export function HomeView() {
               size="lg"
               variant="outline"
               className="h-11 border border-gold/70 bg-transparent text-primary-foreground hover:bg-primary-foreground/10"
-              onClick={() => setView('demo')}
+              onClick={() => setView('atlas')}
             >
-              <Send className="mr-1.5 h-4 w-4" aria-hidden />
-              Explore Demo Tour
+              <Globe2 className="mr-1.5 h-4 w-4" aria-hidden />
+              Explore 3D Atlas
             </Button>
           </div>
         </section>

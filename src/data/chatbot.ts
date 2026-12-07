@@ -6,6 +6,7 @@ export const MENTOR_NAME = 'Veda Vedya Mentor';
 export const CHAT_STARTERS = [
   'What is Veda Vedya?',
   'Show me the courses',
+  'Open the 3D Atlas',
   'What is the free kit?',
   'Fees and offers',
   'The five-layer method',
@@ -20,7 +21,7 @@ export interface Intent {
   id: string;
   patterns: string[];
   answer: string;
-  action?: 'whatsapp' | 'courses' | 'demo' | 'dna' | 'thought' | 'dhatu';
+  action?: 'whatsapp' | 'courses' | 'demo' | 'dna' | 'thought' | 'dhatu' | 'atlas';
 }
 
 const FREE_KIT = courseById('free-kit');
@@ -118,6 +119,12 @@ export const INTENTS: Intent[] = [
     action: 'dhatu',
   },
   {
+    id: 'atlas',
+    patterns: ['atlas', '3d', 'globe', 'map quiz', 'ai map', 'geo', 'geography map', 'interactive map', 'location on map'],
+    answer: `The 3D Atlas — a fully interactive globe with 168 exam-relevant locations across 8 layers: places in news, rivers, mountain ranges, straits, ports, dams, UNESCO heritage and ecology sites. Every entry carries its news context and exam facts, and the AI Map Quiz asks you to answer by clicking the globe itself.`,
+    action: 'atlas',
+  },
+  {
     id: 'enrollment',
     patterns: ['enroll', 'enrol', 'admission', 'join', 'sign up', 'register', 'buy', 'purchase', 'payment'],
     answer: `Enrollment is institute-managed: create your account, and an administrator enrolls you after registration. Add programmes to your enrolment list here and send it to our desk on WhatsApp — or write to ${BRAND.email}. The free kit needs no payment at all.`,
@@ -137,7 +144,7 @@ export const INTENTS: Intent[] = [
   {
     id: 'upsc',
     patterns: ['upsc', 'cse', 'civil services', 'ias', 'ips', 'exam', 'syllabus'],
-    answer: `UPSC CSE is the examination Veda Vedya is built for: Prelims (GS Paper I + CSAT) and Mains (Essay, GS I–IV) with one optional. The syllabus browser maps every paper and subject, and the platform trains the judgment layer the exam actually tests. Veda Vedya is not affiliated with UPSC or the Government of India.`,
+    answer: `UPSC CSE is the examination Veda Vedya is built for: Prelims (GS Paper I + CSAT) and Mains (Essay, GS I–IV) with one optional. The syllabus browser maps every paper and subject, and the platform trains the judgment layer the exam actually tests.`,
     action: 'courses',
   },
 ];

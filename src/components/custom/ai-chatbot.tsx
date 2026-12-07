@@ -26,6 +26,7 @@ interface ChatMessage {
 const ACTION_NAV: Record<string, { view: ViewId; label: string; icon: LucideIcon }> = {
   courses: { view: 'courses', label: 'Open Courses', icon: ArrowRight },
   demo: { view: 'demo', label: 'Open Demo Tour', icon: ArrowRight },
+  atlas: { view: 'atlas', label: 'Open the 3D Atlas', icon: ArrowRight },
   dna: { view: 'dna', label: 'Open Daily News Analysis', icon: ArrowRight },
   thought: { view: 'thought', label: 'Open Thought of the Day', icon: ArrowRight },
   dhatu: { view: 'dhatu', label: 'Open Dhatu of the Week', icon: ArrowRight },

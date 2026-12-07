@@ -126,9 +126,9 @@ export function TermsView() {
                 {BRAND.disclaimer}
               </p>
               <p className="text-[15px] leading-relaxed text-muted-foreground">
-                The platform publishes preparation content as published by the
-                institute; syllabus references follow the examination as published by
-                UPSC.
+                The platform publishes preparation content as issued by the
+                institute; syllabus references follow the official examination
+                notifications.
               </p>
             </div>
           </div>

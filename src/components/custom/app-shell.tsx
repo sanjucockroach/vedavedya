@@ -9,6 +9,7 @@ import { HomeView } from '@/views/home-view';
 import { CoursesView } from '@/views/courses-view';
 import { WhyView } from '@/views/why-view';
 import { SyllabusView } from '@/views/syllabus-view';
+import { AtlasView } from '@/views/atlas-view';
 import { DNAView } from '@/views/dna-view';
 import { ThoughtView } from '@/views/thought-view';
 import { DhatuView } from '@/views/dhatu-view';
@@ -36,6 +37,7 @@ export function AppShell() {
           {view === 'courses' && <CoursesView />}
           {view === 'why' && <WhyView />}
           {view === 'syllabus' && <SyllabusView />}
+          {view === 'atlas' && <AtlasView />}
           {view === 'dna' && <DNAView />}
           {view === 'thought' && <ThoughtView />}
           {view === 'dhatu' && <DhatuView />}

@@ -158,7 +158,7 @@ export function SiteFooter() {
           <span>
             Copyright {COPYRIGHT_YEAR} {BRAND.name}. All rights reserved.
           </span>
-          <span>{BRAND.disclaimer}</span>
+          <span>{BRAND.motto}</span>
         </div>
       </div>
     </footer>
